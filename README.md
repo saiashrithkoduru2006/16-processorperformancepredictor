@@ -5,7 +5,7 @@ Essentials of Data Science (CS5113) | Mahindra University | 2026
 
 **Members:**
 
-SE24UMCS058 - A S G S Raghuram
+SE24UMCS058 - aadanki shiva Ganga Sai Raghuram
 
 SE24UMCS003 - Sai Ashrith Koduru
 
