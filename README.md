@@ -40,7 +40,7 @@ We compared a mean predictor, Ridge Regression and Random Forest. Our grouped-va
 
 ## How to run
 
-Use Python 3.10 or newer and execute commands from the repository root:
+Use Python 3.11 or newer and execute commands from the repository root:
 
 ```bash
 python -m pip install -r requirements.txt
@@ -58,6 +58,8 @@ The five Jupyter notebooks are in `notebooks/` and can also be opened without re
 ```bash
 streamlit run demo_streamlit.py
 ```
+
+Alternatively, run `python demo_cpu_predictor.py` for a command-line demonstration if Streamlit is unavailable.
 
 The demo estimates benchmark scores using trained in-sample illustrative models. It is not a measured CPU benchmark or an independent test result.
 
