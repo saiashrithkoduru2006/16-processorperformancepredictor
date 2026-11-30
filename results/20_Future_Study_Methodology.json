@@ -1,0 +1,19 @@
+{
+  "input_sha256": "365a876ab6dd84bb4116248fd688158493f1728858bfd3b7c3afecf1e8d1ccb0",
+  "scope": "Intel/AMD; matched Desktop 4\u201316-core mainstream segment, excluding Xeon/EPYC/Threadripper; 2017\u20132025 history; 2026 partial diagnostic",
+  "forecast_targets": [
+    "passmark_single_thread",
+    "passmark_multi_core"
+  ],
+  "history_years": "2019\u20132025",
+  "model_selection": "rolling-origin 2021\u20132024 1-year median absolute percentage error comparing persistence with Theil-Sen log trend",
+  "forecast_years": [
+    2026,
+    2027,
+    2028,
+    2030
+  ],
+  "forecast_band": "within-year CPU bootstrap 10th\u201390th quantile broadened by empirical backtest error; indicative scenario range NOT confidence interval",
+  "important_qualification": "forecast is conditional extrapolation of historical cohort 75th percentile; separate historic CAGR extrapolation is a counterfactual what-if, not prediction of particular unreleased CPU or 2027 technology",
+  "source_verification": "benchmark score sources not comprehensively independent; indicative only"
+}

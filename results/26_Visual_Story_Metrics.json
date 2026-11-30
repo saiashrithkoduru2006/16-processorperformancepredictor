@@ -1,0 +1,152 @@
+{
+  "master_records": 4717,
+  "benchmark_rows": 1340,
+  "positive_scores": 4380,
+  "benchmarks_by_type": {
+    "passmark_single_thread": 1327,
+    "passmark_multi_core": 1334,
+    "geekbench7_single_core": 435,
+    "geekbench7_multi_core": 433,
+    "cinebench_2026_multi": 181,
+    "cinebench_2024_multi": 272,
+    "cinebench_r23_multi": 398
+  },
+  "source_log_entries": 3746,
+  "manufacturers": {
+    "Intel": 712,
+    "AMD": 583,
+    "Apple": 30,
+    "Qualcomm": 15
+  },
+  "earliest_release_year": 2005,
+  "latest_release_year": 2026,
+  "missing_release_years": 25,
+  "unverified_benchmark_rows": 1340,
+  "apple_cores_review_rows": 6,
+  "m7_illustrative_center": 4480.5,
+  "m7_illustrative_min_recent_gains": 4374.0,
+  "m7_illustrative_max_recent_gains": 4770.5,
+  "m7_growth_assumption_pct": 11.87,
+  "figures": [
+    {
+      "file": "01_year_coverage.png",
+      "question": "When does our collected dataset cover the most CPUs?",
+      "interpretation": "Coverage is uneven. Small early-year cohorts cannot support confident industry-wide claims."
+    },
+    {
+      "file": "02_scores_by_benchmark.png",
+      "question": "Which outcome can we model reliably?",
+      "interpretation": "PassMark targets have much broader coverage than most Cinebench and Geekbench targets."
+    },
+    {
+      "file": "03_vendor_coverage_heatmap.png",
+      "question": "Are all manufacturers equally represented?",
+      "interpretation": "Cross-architecture tests are limited by very small Apple/Qualcomm cohorts and missing targets."
+    },
+    {
+      "file": "04_missing_hardware_heatmap.png",
+      "question": "Which features need special handling?",
+      "interpretation": "Missingness differs by vendor; imputations must be learned on training folds only."
+    },
+    {
+      "file": "05_source_verification_gap.png",
+      "question": "Can we claim every value is independently checked?",
+      "interpretation": "No. Logs are useful provenance, but mostly link to listings rather than model-specific score evidence."
+    },
+    {
+      "file": "06_single_core_evolution.png",
+      "question": "How did upper-quartile scores change over recent generations?",
+      "interpretation": "Scores describe the processors present in each year; models, prices and workload conditions are not held fixed."
+    },
+    {
+      "file": "07_multi_core_evolution.png",
+      "question": "How did upper-quartile scores change over recent generations?",
+      "interpretation": "Scores describe the processors present in each year; models, prices and workload conditions are not held fixed."
+    },
+    {
+      "file": "08_2019_2025_cohort_gain.png",
+      "question": "What was the 2019\u20132025 relative change?",
+      "interpretation": "Multi-core gains can reflect increasing cores and shifts in sampled products; this is not a same-CPU speedup."
+    },
+    {
+      "file": "09_early_to_current.png",
+      "question": "How different are the early and modern CPU cohorts?",
+      "interpretation": "Long-run gains are visible but historical sampling changes; not a Moore\u2019s Law estimate or fixed-workload experiment."
+    },
+    {
+      "file": "10_cores_vs_multicore.png",
+      "question": "How is performance associated with core count?",
+      "interpretation": "Core count is a useful predictor, but architecture, clocks and sampling are important confounders."
+    },
+    {
+      "file": "11_boost_vs_single.png",
+      "question": "Does GHz alone predict performance?",
+      "interpretation": "No single specification determines performance across different architectures and workloads."
+    },
+    {
+      "file": "12_scaling_proxy.png",
+      "question": "Do more cores produce proportionately larger multi-core scores?",
+      "interpretation": "The ratio is an index, NOT CPU core efficiency, speedup, power efficiency, or an apples-to-apples runtime ratio."
+    },
+    {
+      "file": "13_feature_set_r2.png",
+      "question": "Does feature engineering actually improve prediction?",
+      "interpretation": "The basic hardware features provide most gains; added attributes require missing-data-aware processing."
+    },
+    {
+      "file": "14_cv_vs_future_r2.png",
+      "question": "Do models predict new processor generations as well as ordinary unseen CPUs?",
+      "interpretation": "Not necessarily; test populations and distributions differ, so scores should not be treated as paired identical conditions."
+    },
+    {
+      "file": "15_future_normalized_mae.png",
+      "question": "Does the model beat a trivial prediction on newer hardware?",
+      "interpretation": "Normalization compares improvement within benchmark types, not their raw units."
+    },
+    {
+      "file": "16_cross_architecture_transfer.png",
+      "question": "Will Intel/AMD-trained rules generalize to Apple/Qualcomm?",
+      "interpretation": "Small vendor test samples and different platforms mean large uncertainty; poor transfer is informative."
+    },
+    {
+      "file": "17_new_cpu_scatter_passmark.png",
+      "question": "Which newer CPU scores are badly over- or under-predicted?",
+      "interpretation": "Points far from the 45-degree line are errors; these can expose regime shifts or incorrect source records."
+    },
+    {
+      "file": "18_new_cpu_scatter_geekbench.png",
+      "question": "Which newer CPU scores are badly over- or under-predicted?",
+      "interpretation": "Points far from the 45-degree line are errors; these can expose regime shifts or incorrect source records."
+    },
+    {
+      "file": "19_forecast_backtest_comparison.png",
+      "question": "Which simple forecasting strategy is less misleading on recent history?",
+      "interpretation": "Short one-year backtests favor persistence for several series; long-run extrapolation is therefore unsafe."
+    },
+    {
+      "file": "20_bootstrap_intervals.png",
+      "question": "How stable was the apparent improvement on the reused held-out set?",
+      "interpretation": "CIs are conditional on Phase 4 tested CPUs, not evidence of unseen-generation performance or data quality."
+    },
+    {
+      "file": "21_permutation_importance.png",
+      "question": "What increases model error when a feature is shuffled?",
+      "interpretation": "Permutation importance measures prediction reliance in one previous holdout, not physical causation."
+    },
+    {
+      "file": "22_apple_m1_m7.png",
+      "question": "How much did base Apple M-series single-core scores change?",
+      "interpretation": "M7 figure is a conditional illustrative extrapolation; the dataset has only six observed generations."
+    },
+    {
+      "file": "23_apple_core_count_conflicts.png",
+      "question": "Can we trust every specification in the merged dataset?",
+      "interpretation": "No. This systematic mismatch check identifies rows for manual verification before architecture conclusions."
+    },
+    {
+      "file": "24_long_horizon_what_if.png",
+      "question": "What can long-run forecasts tell us without future architecture data?",
+      "interpretation": "They show sensitivity to assumptions, not plausible M-series or future processor specifications."
+    }
+  ]
+}

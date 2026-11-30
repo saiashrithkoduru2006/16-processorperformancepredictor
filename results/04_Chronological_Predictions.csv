@@ -1,0 +1,703 @@
+benchmark_row,cpu_identity,cpu_name,manufacturer,release_year_safe_for_chronological_test,target,model,actual,predicted,abs_error
+1,Apple | apple m6 12 core,Apple M6 12 Core,Apple,2026.0,passmark_single_thread,mean,6413.0,1835.9949748743718,4577.005025125628
+2,Apple | apple m5 ultra 36 core,Apple M5 Ultra 36 Core,Apple,2026.0,passmark_single_thread,mean,6336.0,1835.9949748743718,4500.005025125628
+3,Apple | apple m5 ultra 30 core,Apple M5 Ultra 30 Core,Apple,2026.0,passmark_single_thread,mean,6286.0,1835.9949748743718,4450.005025125628
+4,Apple | apple m5 max 18 core,Apple M5 Max 18 Core,Apple,2026.0,passmark_single_thread,mean,5965.0,1835.9949748743718,4129.005025125628
+5,Apple | apple m5 pro 18 core,Apple M5 Pro 18 Core,Apple,2026.0,passmark_single_thread,mean,5943.0,1835.9949748743718,4107.005025125628
+6,Apple | apple m5 pro 15 core,Apple M5 Pro 15 Core,Apple,2026.0,passmark_single_thread,mean,5907.0,1835.9949748743718,4071.005025125628
+8,Apple | apple m3 ultra 28 core,Apple M3 Ultra 28 Core,Apple,2025.0,passmark_single_thread,mean,5122.0,1835.9949748743718,3286.005025125628
+9,Intel | intel core ultra 9 285k,Intel Core Ultra 9 285K,Intel,2024.0,passmark_single_thread,mean,5087.0,1835.9949748743718,3251.005025125628
+10,Intel | intel core ultra 7 270k plus,Intel Core Ultra 7 270K Plus,Intel,2026.0,passmark_single_thread,mean,5074.0,1835.9949748743718,3238.005025125628
+11,Apple | apple m3 ultra 32 core,Apple M3 Ultra 32 Core,Apple,2025.0,passmark_single_thread,mean,5064.0,1835.9949748743718,3228.005025125628
+12,Intel | intel core ultra 7 265k,Intel Core Ultra 7 265K,Intel,2024.0,passmark_single_thread,mean,4928.0,1835.9949748743718,3092.005025125628
+13,Intel | intel core ultra 7 265kf,Intel Core Ultra 7 265KF,Intel,2024.0,passmark_single_thread,mean,4923.0,1835.9949748743718,3087.005025125628
+14,Intel | intel core ultra 9 285,Intel Core Ultra 9 285,Intel,2025.0,passmark_single_thread,mean,4902.0,1835.9949748743718,3066.005025125628
+15,Intel | intel core ultra 9 290k plus,Intel Core Ultra 9 290K Plus,Intel,2026.0,passmark_single_thread,mean,4823.0,1835.9949748743718,2987.005025125628
+16,Intel | intel core i9-14900ks,Intel Core i9-14900KS,Intel,2024.0,passmark_single_thread,mean,4804.0,1835.9949748743718,2968.005025125628
+18,Intel | intel core ultra 5 250kf plus,Intel Core Ultra 5 250KF Plus,Intel,2026.0,passmark_single_thread,mean,4775.0,1835.9949748743718,2939.005025125628
+19,Intel | intel core ultra 7 265f,Intel Core Ultra 7 265F,Intel,2025.0,passmark_single_thread,mean,4756.0,1835.9949748743718,2920.005025125628
+20,Intel | intel core ultra 5 250k plus,Intel Core Ultra 5 250K Plus,Intel,2026.0,passmark_single_thread,mean,4752.0,1835.9949748743718,2916.005025125628
+22,AMD | amd ryzen 9 9950x3d,AMD Ryzen 9 9950X3D,AMD,2025.0,passmark_single_thread,mean,4737.0,1835.9949748743718,2901.005025125628
+23,AMD | amd ryzen 9 9950x,AMD Ryzen 9 9950X,AMD,2024.0,passmark_single_thread,mean,4726.0,1835.9949748743718,2890.005025125628
+24,Intel | intel core ultra 5 245kf,Intel Core Ultra 5 245KF,Intel,2024.0,passmark_single_thread,mean,4717.0,1835.9949748743718,2881.005025125628
+26,Intel | intel core ultra 5 245k,Intel Core Ultra 5 245K,Intel,2024.0,passmark_single_thread,mean,4710.0,1835.9949748743718,2874.005025125628
+27,AMD | amd ryzen 7 9850x3d,AMD Ryzen 7 9850X3D,AMD,2026.0,passmark_single_thread,mean,4707.0,1835.9949748743718,2871.005025125628
+31,AMD | amd ryzen 9 9950x3d2,AMD Ryzen 9 9950X3D2,AMD,2026.0,passmark_single_thread,mean,4673.0,1835.9949748743718,2837.005025125628
+32,AMD | amd ryzen 9 9900x,AMD Ryzen 9 9900X,AMD,2024.0,passmark_single_thread,mean,4671.0,1835.9949748743718,2835.005025125628
+33,AMD | amd ryzen 9 pro 9965,AMD Ryzen 9 PRO 9965,AMD,2026.0,passmark_single_thread,mean,4669.0,1835.9949748743718,2833.005025125628
+34,AMD | amd ryzen 7 9700f,AMD Ryzen 7 9700F,AMD,2025.0,passmark_single_thread,mean,4643.0,1835.9949748743718,2807.005025125628
+35,AMD | amd ryzen 7 9700x,AMD Ryzen 7 9700X,AMD,2024.0,passmark_single_thread,mean,4642.0,1835.9949748743718,2806.005025125628
+36,AMD | amd ryzen 5 pro 9655,AMD Ryzen 5 PRO 9655,AMD,2026.0,passmark_single_thread,mean,4640.0,1835.9949748743718,2804.005025125628
+37,Apple | apple m4 max 14 core,Apple M4 Max 14 Core,Apple,2025.0,passmark_single_thread,mean,4635.0,1835.9949748743718,2799.005025125628
+38,AMD | amd ryzen 9 9900x3d,AMD Ryzen 9 9900X3D,AMD,2025.0,passmark_single_thread,mean,4627.0,1835.9949748743718,2791.005025125628
+39,AMD | amd ryzen 9 pro 9945,AMD Ryzen 9 PRO 9945,AMD,2025.0,passmark_single_thread,mean,4619.0,1835.9949748743718,2783.005025125628
+40,AMD | amd ryzen 7 pro 9755,AMD Ryzen 7 PRO 9755,AMD,2026.0,passmark_single_thread,mean,4613.0,1835.9949748743718,2777.005025125628
+41,Intel | intel core ultra 7 265,Intel Core Ultra 7 265,Intel,2025.0,passmark_single_thread,mean,4605.0,1835.9949748743718,2769.005025125628
+42,AMD | amd ryzen 9 pro 9955,AMD Ryzen 9 PRO 9955,AMD,2026.0,passmark_single_thread,mean,4591.0,1835.9949748743718,2755.005025125628
+43,Intel | intel core ultra 9 285t,Intel Core Ultra 9 285T,Intel,2025.0,passmark_single_thread,mean,4590.0,1835.9949748743718,2754.005025125628
+45,Apple | apple m4 max 16 core,Apple M4 Max 16 Core,Apple,2025.0,passmark_single_thread,mean,4582.0,1835.9949748743718,2746.005025125628
+46,AMD | amd ryzen threadripper 9960x,AMD Ryzen Threadripper 9960X,AMD,2025.0,passmark_single_thread,mean,4579.0,1835.9949748743718,2743.005025125628
+47,AMD | amd ryzen threadripper pro 9945wx,AMD Ryzen Threadripper PRO 9945WX,AMD,2025.0,passmark_single_thread,mean,4574.0,1835.9949748743718,2738.005025125628
+48,Intel | intel core ultra 3 205,Intel Core Ultra 3 205,Intel,2026.0,passmark_single_thread,mean,4572.0,1835.9949748743718,2736.005025125628
+49,AMD | amd ryzen 5 pro 9645,AMD Ryzen 5 PRO 9645,AMD,2025.0,passmark_single_thread,mean,4571.0,1835.9949748743718,2735.005025125628
+50,AMD | amd ryzen 5 9600x,AMD Ryzen 5 9600X,AMD,2024.0,passmark_single_thread,mean,4568.0,1835.9949748743718,2732.005025125628
+51,Intel | intel core ultra 5 235a,Intel Core Ultra 5 235A,Intel,2025.0,passmark_single_thread,mean,4557.0,1835.9949748743718,2721.005025125628
+52,AMD | amd ryzen threadripper 9980x,AMD Ryzen Threadripper 9980X,AMD,2025.0,passmark_single_thread,mean,4556.0,1835.9949748743718,2720.005025125628
+54,AMD | amd ryzen threadripper 9970x,AMD Ryzen Threadripper 9970X,AMD,2025.0,passmark_single_thread,mean,4554.0,1835.9949748743718,2718.005025125628
+55,Apple | apple m4 pro 12 core,Apple M4 Pro 12 Core,Apple,2024.0,passmark_single_thread,mean,4552.0,1835.9949748743718,2716.005025125628
+56,Intel | intel core ultra 5 230f,Intel Core Ultra 5 230F,Intel,2025.0,passmark_single_thread,mean,4552.0,1835.9949748743718,2716.005025125628
+57,Apple | apple m4 pro 14 core,Apple M4 Pro 14 Core,Apple,2024.0,passmark_single_thread,mean,4543.0,1835.9949748743718,2707.005025125628
+58,AMD | amd ryzen 7 pro 9745,AMD Ryzen 7 PRO 9745,AMD,2025.0,passmark_single_thread,mean,4541.0,1835.9949748743718,2705.005025125628
+59,AMD | amd ryzen threadripper pro 9995wx,AMD Ryzen Threadripper PRO 9995WX,AMD,2025.0,passmark_single_thread,mean,4536.0,1835.9949748743718,2700.005025125628
+60,AMD | amd ryzen threadripper pro 9965wx,AMD Ryzen Threadripper PRO 9965WX,AMD,2025.0,passmark_single_thread,mean,4530.0,1835.9949748743718,2694.005025125628
+61,AMD | amd ryzen threadripper pro 9955wx,AMD Ryzen Threadripper PRO 9955WX,AMD,2025.0,passmark_single_thread,mean,4525.0,1835.9949748743718,2689.005025125628
+62,Intel | intel core i9-14900f,Intel Core i9-14900F,Intel,2024.0,passmark_single_thread,mean,4507.0,1835.9949748743718,2671.005025125628
+64,Apple | apple m4 10 core,Apple M4 10 Core,Apple,2024.0,passmark_single_thread,mean,4489.0,1835.9949748743718,2653.005025125628
+65,AMD | amd ryzen threadripper pro 9985wx,AMD Ryzen Threadripper PRO 9985WX,AMD,2025.0,passmark_single_thread,mean,4486.0,1835.9949748743718,2650.005025125628
+66,Apple | apple m4 8 core,Apple M4 8 Core,Apple,2024.0,passmark_single_thread,mean,4485.0,1835.9949748743718,2649.005025125628
+69,Intel | intel core ultra 5 245,Intel Core Ultra 5 245,Intel,2025.0,passmark_single_thread,mean,4466.0,1835.9949748743718,2630.005025125628
+71,AMD | amd ryzen 7 pro 9755x3d,AMD Ryzen 7 PRO 9755X3D,AMD,2026.0,passmark_single_thread,mean,4444.0,1835.9949748743718,2608.005025125628
+72,AMD | amd ryzen threadripper pro 9975wx,AMD Ryzen Threadripper PRO 9975WX,AMD,2025.0,passmark_single_thread,mean,4434.0,1835.9949748743718,2598.005025125628
+73,AMD | amd ryzen 7 9800x3d,AMD Ryzen 7 9800X3D,AMD,2024.0,passmark_single_thread,mean,4420.0,1835.9949748743718,2584.005025125628
+74,Intel | intel core ultra 5 225,Intel Core Ultra 5 225,Intel,2025.0,passmark_single_thread,mean,4418.0,1835.9949748743718,2582.005025125628
+75,Intel | intel core ultra 5 225f,Intel Core Ultra 5 225F,Intel,2025.0,passmark_single_thread,mean,4400.0,1835.9949748743718,2564.005025125628
+77,Intel | intel core ultra 7 265t,Intel Core Ultra 7 265T,Intel,2025.0,passmark_single_thread,mean,4393.0,1835.9949748743718,2557.005025125628
+78,Intel | intel core ultra 5 235,Intel Core Ultra 5 235,Intel,2025.0,passmark_single_thread,mean,4386.0,1835.9949748743718,2550.005025125628
+79,AMD | amd ryzen 5 9600,AMD Ryzen 5 9600,AMD,2025.0,passmark_single_thread,mean,4379.0,1835.9949748743718,2543.005025125628
+81,Intel | intel core ultra 5 235t,Intel Core Ultra 5 235T,Intel,2025.0,passmark_single_thread,mean,4329.0,1835.9949748743718,2493.005025125628
+82,Intel | intel core i9-14900,Intel Core i9-14900,Intel,2024.0,passmark_single_thread,mean,4313.0,1835.9949748743718,2477.005025125628
+83,AMD | amd ryzen ai 7 450g,AMD Ryzen AI 7 450G,AMD,2026.0,passmark_single_thread,mean,4309.0,1835.9949748743718,2473.005025125628
+86,Intel | intel core ultra 5 245t,Intel Core Ultra 5 245T,Intel,2025.0,passmark_single_thread,mean,4272.0,1835.9949748743718,2436.005025125628
+88,Intel | intel core ultra 5 225t,Intel Core Ultra 5 225T,Intel,2025.0,passmark_single_thread,mean,4258.0,1835.9949748743718,2422.005025125628
+89,AMD | amd ryzen 5 9500f,AMD Ryzen 5 9500F,AMD,2025.0,passmark_single_thread,mean,4257.0,1835.9949748743718,2421.005025125628
+90,Intel | intel core i7-14700f,Intel Core i7-14700F,Intel,2024.0,passmark_single_thread,mean,4255.0,1835.9949748743718,2419.005025125628
+92,Intel | intel core i7-14790f,Intel Core i7-14790F,Intel,2025.0,passmark_single_thread,mean,4236.0,1835.9949748743718,2400.005025125628
+93,Intel | intel core i7-14700,Intel Core i7-14700,Intel,2024.0,passmark_single_thread,mean,4232.0,1835.9949748743718,2396.005025125628
+96,AMD | amd ryzen ai 7 pro 450g,AMD Ryzen AI 7 PRO 450G,AMD,2026.0,passmark_single_thread,mean,4192.0,1835.9949748743718,2356.005025125628
+99,AMD | amd ryzen 9 pro 9965x3d,AMD Ryzen 9 PRO 9965X3D,AMD,2026.0,passmark_single_thread,mean,4169.0,1835.9949748743718,2333.005025125628
+101,Intel | intel core i5-14600,Intel Core i5-14600,Intel,2024.0,passmark_single_thread,mean,4161.0,1835.9949748743718,2325.005025125628
+109,AMD | amd ryzen ai max+ 388,AMD Ryzen AI Max+ 388,AMD,2025.0,passmark_single_thread,mean,4116.0,1835.9949748743718,2280.005025125628
+116,AMD | amd ryzen ai max 385,AMD Ryzen AI Max 385,AMD,2025.0,passmark_single_thread,mean,4072.0,1835.9949748743718,2236.005025125628
+117,AMD | amd ryzen ai max+ pro 495,AMD Ryzen AI Max+ PRO 495,AMD,2026.0,passmark_single_thread,mean,4066.0,1835.9949748743718,2230.005025125628
+118,AMD | amd ryzen ai 5 440g,AMD Ryzen AI 5 440G,AMD,2026.0,passmark_single_thread,mean,4060.0,1835.9949748743718,2224.005025125628
+121,AMD | amd ryzen ai max 390,AMD Ryzen AI Max 390,AMD,2025.0,passmark_single_thread,mean,4039.0,1835.9949748743718,2203.005025125628
+122,Intel | intel core i9-14900t,Intel Core i9-14900T,Intel,2024.0,passmark_single_thread,mean,4032.0,1835.9949748743718,2196.005025125628
+124,AMD | amd ryzen ai max+ 392,AMD Ryzen AI Max+ 392,AMD,2026.0,passmark_single_thread,mean,4026.0,1835.9949748743718,2190.005025125628
+130,AMD | amd ryzen ai max pro 385,AMD Ryzen AI Max Pro 385,AMD,2025.0,passmark_single_thread,mean,4000.0,1835.9949748743718,2164.005025125628
+142,Intel | intel core i5-14600t,Intel Core i5-14600T,Intel,2024.0,passmark_single_thread,mean,3752.0,1835.9949748743718,1916.0050251256282
+143,AMD | amd ryzen 7 8700f,AMD Ryzen 7 8700F,AMD,2024.0,passmark_single_thread,mean,3872.0,1835.9949748743718,2036.0050251256282
+144,AMD | amd ryzen 7 8700g,AMD Ryzen 7 8700G,AMD,2024.0,passmark_single_thread,mean,3920.0,1835.9949748743718,2084.005025125628
+149,Intel | intel core i5-14500t,Intel Core i5-14500T,Intel,2024.0,passmark_single_thread,mean,3736.0,1835.9949748743718,1900.0050251256282
+151,Intel | intel core i5-14500,Intel Core i5-14500,Intel,2024.0,passmark_single_thread,mean,3924.0,1835.9949748743718,2088.005025125628
+153,Intel | intel core i3-14100f,Intel Core i3-14100F,Intel,2024.0,passmark_single_thread,mean,3774.0,1835.9949748743718,1938.0050251256282
+154,Intel | intel core i3-14100,Intel Core i3-14100,Intel,2024.0,passmark_single_thread,mean,3763.0,1835.9949748743718,1927.0050251256282
+155,Intel | intel core i5-14400f,Intel Core i5-14400F,Intel,2024.0,passmark_single_thread,mean,3700.0,1835.9949748743718,1864.0050251256282
+159,Intel | intel core i5-14400,Intel Core i5-14400,Intel,2024.0,passmark_single_thread,mean,3740.0,1835.9949748743718,1904.0050251256282
+167,AMD | amd ryzen 5 5600gt,AMD Ryzen 5 5600GT,AMD,2024.0,passmark_single_thread,mean,3332.0,1835.9949748743718,1496.0050251256282
+168,AMD | amd ryzen 7 5700x3d,AMD Ryzen 7 5700X3D,AMD,2024.0,passmark_single_thread,mean,2969.0,1835.9949748743718,1133.0050251256282
+171,AMD | amd a10-6790b apu,AMD A10-6790B APU,AMD,2025.0,passmark_single_thread,mean,779.0,1835.9949748743718,1056.9949748743718
+172,AMD | amd ryzen 3 pro 5355g,AMD Ryzen 3 PRO 5355G,AMD,2024.0,passmark_single_thread,mean,3096.0,1835.9949748743718,1260.0050251256282
+173,AMD | amd ryzen 3 pro 5355ge,AMD Ryzen 3 PRO 5355GE,AMD,2024.0,passmark_single_thread,mean,3089.0,1835.9949748743718,1253.0050251256282
+175,AMD | amd ryzen 5 5500x3d,AMD Ryzen 5 5500X3D,AMD,2025.0,passmark_single_thread,mean,2932.0,1835.9949748743718,1096.0050251256282
+176,AMD | amd ryzen 5 5600f,AMD Ryzen 5 5600F,AMD,2025.0,passmark_single_thread,mean,2872.0,1835.9949748743718,1036.0050251256282
+177,AMD | amd ryzen 5 5600xt,AMD Ryzen 5 5600XT,AMD,2024.0,passmark_single_thread,mean,3467.0,1835.9949748743718,1631.0050251256282
+178,AMD | amd ryzen 5 7400,AMD Ryzen 5 7400,AMD,2025.0,passmark_single_thread,mean,3311.0,1835.9949748743718,1475.0050251256282
+179,AMD | amd ryzen 5 7400f,AMD Ryzen 5 7400F,AMD,2025.0,passmark_single_thread,mean,3681.0,1835.9949748743718,1845.0050251256282
+180,AMD | amd ryzen 5 7500,AMD Ryzen 5 7500,AMD,2026.0,passmark_single_thread,mean,3813.0,1835.9949748743718,1977.0050251256282
+181,AMD | amd ryzen 5 7500x3d,AMD Ryzen 5 7500X3D,AMD,2025.0,passmark_single_thread,mean,3501.0,1835.9949748743718,1665.0050251256282
+182,AMD | amd ryzen 5 pro 7445,AMD Ryzen 5 PRO 7445,AMD,2025.0,passmark_single_thread,mean,3411.0,1835.9949748743718,1575.0050251256282
+183,AMD | amd ryzen 7 7700x3d,AMD Ryzen 7 7700X3D,AMD,2026.0,passmark_single_thread,mean,3546.0,1835.9949748743718,1710.0050251256282
+184,AMD | amd ryzen 7 pro 5755g,AMD Ryzen 7 PRO 5755G,AMD,2024.0,passmark_single_thread,mean,3366.0,1835.9949748743718,1530.0050251256282
+185,AMD | amd ryzen 7 pro 5755ge,AMD Ryzen 7 PRO 5755GE,AMD,2024.0,passmark_single_thread,mean,3353.0,1835.9949748743718,1517.0050251256282
+186,AMD | amd ryzen ai 5 pro 435g,AMD Ryzen AI 5 PRO 435G,AMD,2026.0,passmark_single_thread,mean,3829.0,1835.9949748743718,1993.0050251256282
+188,Intel | intel 300t,Intel 300T,Intel,2024.0,passmark_single_thread,mean,2702.0,1835.9949748743718,866.0050251256282
+189,Intel | intel core 5 120,Intel Core 5 120,Intel,2025.0,passmark_single_thread,mean,3588.0,1835.9949748743718,1752.0050251256282
+190,Intel | intel core 5 120f,Intel Core 5 120F,Intel,2025.0,passmark_single_thread,mean,3636.0,1835.9949748743718,1800.0050251256282
+192,Intel | intel pentium g6952 @ 2.80ghz,Intel Pentium G6952 @ 2.80GHz,Intel,2026.0,passmark_single_thread,mean,765.0,1835.9949748743718,1070.9949748743718
+266,AMD | amd ryzen 7 5700,AMD Ryzen 7 5700,AMD,2024.0,passmark_single_thread,mean,3299.0,1835.9949748743718,1463.0050251256282
+1,Apple | apple m6 12 core,Apple M6 12 Core,Apple,2026.0,passmark_single_thread,rf,6413.0,4205.77586734694,2207.22413265306
+2,Apple | apple m5 ultra 36 core,Apple M5 Ultra 36 Core,Apple,2026.0,passmark_single_thread,rf,6336.0,4208.044914965987,2127.955085034013
+3,Apple | apple m5 ultra 30 core,Apple M5 Ultra 30 Core,Apple,2026.0,passmark_single_thread,rf,6286.0,4208.044914965987,2077.955085034013
+4,Apple | apple m5 max 18 core,Apple M5 Max 18 Core,Apple,2026.0,passmark_single_thread,rf,5965.0,4205.77586734694,1759.2241326530602
+5,Apple | apple m5 pro 18 core,Apple M5 Pro 18 Core,Apple,2026.0,passmark_single_thread,rf,5943.0,4205.77586734694,1737.2241326530602
+6,Apple | apple m5 pro 15 core,Apple M5 Pro 15 Core,Apple,2026.0,passmark_single_thread,rf,5907.0,4205.77586734694,1701.2241326530602
+8,Apple | apple m3 ultra 28 core,Apple M3 Ultra 28 Core,Apple,2025.0,passmark_single_thread,rf,5122.0,4208.044914965987,913.9550850340129
+9,Intel | intel core ultra 9 285k,Intel Core Ultra 9 285K,Intel,2024.0,passmark_single_thread,rf,5087.0,4351.7796768707485,735.2203231292515
+10,Intel | intel core ultra 7 270k plus,Intel Core Ultra 7 270K Plus,Intel,2026.0,passmark_single_thread,rf,5074.0,4271.396343537415,802.6036564625847
+11,Apple | apple m3 ultra 32 core,Apple M3 Ultra 32 Core,Apple,2025.0,passmark_single_thread,rf,5064.0,4208.044914965987,855.9550850340129
+12,Intel | intel core ultra 7 265k,Intel Core Ultra 7 265K,Intel,2024.0,passmark_single_thread,rf,4928.0,4264.861717687074,663.1382823129261
+13,Intel | intel core ultra 7 265kf,Intel Core Ultra 7 265KF,Intel,2024.0,passmark_single_thread,rf,4923.0,4264.861717687074,658.1382823129261
+14,Intel | intel core ultra 9 285,Intel Core Ultra 9 285,Intel,2025.0,passmark_single_thread,rf,4902.0,4257.110391156462,644.8896088435376
+15,Intel | intel core ultra 9 290k plus,Intel Core Ultra 9 290K Plus,Intel,2026.0,passmark_single_thread,rf,4823.0,2191.645034013606,2631.354965986394
+16,Intel | intel core i9-14900ks,Intel Core i9-14900KS,Intel,2024.0,passmark_single_thread,rf,4804.0,4642.202091836733,161.79790816326658
+18,Intel | intel core ultra 5 250kf plus,Intel Core Ultra 5 250KF Plus,Intel,2026.0,passmark_single_thread,rf,4775.0,4091.656411564628,683.3435884353721
+19,Intel | intel core ultra 7 265f,Intel Core Ultra 7 265F,Intel,2025.0,passmark_single_thread,rf,4756.0,4121.0216666666665,634.9783333333335
+20,Intel | intel core ultra 5 250k plus,Intel Core Ultra 5 250K Plus,Intel,2026.0,passmark_single_thread,rf,4752.0,4091.656411564628,660.3435884353721
+22,AMD | amd ryzen 9 9950x3d,AMD Ryzen 9 9950X3D,AMD,2025.0,passmark_single_thread,rf,4737.0,4250.361088435374,486.63891156462614
+23,AMD | amd ryzen 9 9950x,AMD Ryzen 9 9950X,AMD,2024.0,passmark_single_thread,rf,4726.0,4255.533231292517,470.4667687074834
+24,Intel | intel core ultra 5 245kf,Intel Core Ultra 5 245KF,Intel,2024.0,passmark_single_thread,rf,4717.0,4095.7433163265323,621.2566836734677
+26,Intel | intel core ultra 5 245k,Intel Core Ultra 5 245K,Intel,2024.0,passmark_single_thread,rf,4710.0,4088.5440646258517,621.4559353741483
+27,AMD | amd ryzen 7 9850x3d,AMD Ryzen 7 9850X3D,AMD,2026.0,passmark_single_thread,rf,4707.0,4145.888945578233,561.1110544217672
+31,AMD | amd ryzen 9 9950x3d2,AMD Ryzen 9 9950X3D2,AMD,2026.0,passmark_single_thread,rf,4673.0,4207.486802721089,465.5131972789113
+32,AMD | amd ryzen 9 9900x,AMD Ryzen 9 9900X,AMD,2024.0,passmark_single_thread,rf,4671.0,4186.492653061225,484.5073469387753
+33,AMD | amd ryzen 9 pro 9965,AMD Ryzen 9 PRO 9965,AMD,2026.0,passmark_single_thread,rf,4669.0,4202.030204081632,466.9697959183677
+34,AMD | amd ryzen 7 9700f,AMD Ryzen 7 9700F,AMD,2025.0,passmark_single_thread,rf,4643.0,4122.705000000002,520.2949999999983
+35,AMD | amd ryzen 7 9700x,AMD Ryzen 7 9700X,AMD,2024.0,passmark_single_thread,rf,4642.0,4122.705000000002,519.2949999999983
+36,AMD | amd ryzen 5 pro 9655,AMD Ryzen 5 PRO 9655,AMD,2026.0,passmark_single_thread,rf,4640.0,4068.995306122451,571.004693877549
+37,Apple | apple m4 max 14 core,Apple M4 Max 14 Core,Apple,2025.0,passmark_single_thread,rf,4635.0,4205.77586734694,429.2241326530602
+38,AMD | amd ryzen 9 9900x3d,AMD Ryzen 9 9900X3D,AMD,2025.0,passmark_single_thread,rf,4627.0,4175.957414965988,451.0425850340116
+39,AMD | amd ryzen 9 pro 9945,AMD Ryzen 9 PRO 9945,AMD,2025.0,passmark_single_thread,rf,4619.0,4181.952108843538,437.04789115646236
+40,AMD | amd ryzen 7 pro 9755,AMD Ryzen 7 PRO 9755,AMD,2026.0,passmark_single_thread,rf,4613.0,4106.359591836736,506.6404081632636
+41,Intel | intel core ultra 7 265,Intel Core Ultra 7 265,Intel,2025.0,passmark_single_thread,rf,4605.0,4121.0216666666665,483.97833333333347
+42,AMD | amd ryzen 9 pro 9955,AMD Ryzen 9 PRO 9955,AMD,2026.0,passmark_single_thread,rf,4591.0,4183.224387755103,407.7756122448973
+43,Intel | intel core ultra 9 285t,Intel Core Ultra 9 285T,Intel,2025.0,passmark_single_thread,rf,4590.0,4219.092142857143,370.9078571428572
+45,Apple | apple m4 max 16 core,Apple M4 Max 16 Core,Apple,2025.0,passmark_single_thread,rf,4582.0,4205.77586734694,376.2241326530602
+46,AMD | amd ryzen threadripper 9960x,AMD Ryzen Threadripper 9960X,AMD,2025.0,passmark_single_thread,rf,4579.0,4208.688520408164,370.31147959183636
+47,AMD | amd ryzen threadripper pro 9945wx,AMD Ryzen Threadripper PRO 9945WX,AMD,2025.0,passmark_single_thread,rf,4574.0,4159.836904761905,414.1630952380947
+48,Intel | intel core ultra 3 205,Intel Core Ultra 3 205,Intel,2026.0,passmark_single_thread,rf,4572.0,2191.645034013606,2380.354965986394
+49,AMD | amd ryzen 5 pro 9645,AMD Ryzen 5 PRO 9645,AMD,2025.0,passmark_single_thread,rf,4571.0,4065.7854081632668,505.21459183673323
+50,AMD | amd ryzen 5 9600x,AMD Ryzen 5 9600X,AMD,2024.0,passmark_single_thread,rf,4568.0,4066.471122448981,501.5288775510189
+51,Intel | intel core ultra 5 235a,Intel Core Ultra 5 235A,Intel,2025.0,passmark_single_thread,rf,4557.0,3897.7173979591835,659.2826020408165
+52,AMD | amd ryzen threadripper 9980x,AMD Ryzen Threadripper 9980X,AMD,2025.0,passmark_single_thread,rf,4556.0,4239.640442176871,316.35955782312885
+54,AMD | amd ryzen threadripper 9970x,AMD Ryzen Threadripper 9970X,AMD,2025.0,passmark_single_thread,rf,4554.0,4204.001853741497,349.99814625850286
+55,Apple | apple m4 pro 12 core,Apple M4 Pro 12 Core,Apple,2024.0,passmark_single_thread,rf,4552.0,4205.77586734694,346.2241326530602
+56,Intel | intel core ultra 5 230f,Intel Core Ultra 5 230F,Intel,2025.0,passmark_single_thread,rf,4552.0,2191.645034013606,2360.354965986394
+57,Apple | apple m4 pro 14 core,Apple M4 Pro 14 Core,Apple,2024.0,passmark_single_thread,rf,4543.0,4205.77586734694,337.2241326530602
+58,AMD | amd ryzen 7 pro 9745,AMD Ryzen 7 PRO 9745,AMD,2025.0,passmark_single_thread,rf,4541.0,4108.705646258504,432.2943537414958
+59,AMD | amd ryzen threadripper pro 9995wx,AMD Ryzen Threadripper PRO 9995WX,AMD,2025.0,passmark_single_thread,rf,4536.0,4199.661428571429,336.3385714285714
+60,AMD | amd ryzen threadripper pro 9965wx,AMD Ryzen Threadripper PRO 9965WX,AMD,2025.0,passmark_single_thread,rf,4530.0,4171.330833333334,358.66916666666566
+61,AMD | amd ryzen threadripper pro 9955wx,AMD Ryzen Threadripper PRO 9955WX,AMD,2025.0,passmark_single_thread,rf,4525.0,4162.686904761906,362.3130952380943
+62,Intel | intel core i9-14900f,Intel Core i9-14900F,Intel,2024.0,passmark_single_thread,rf,4507.0,4574.846020408162,67.84602040816208
+64,Apple | apple m4 10 core,Apple M4 10 Core,Apple,2024.0,passmark_single_thread,rf,4489.0,4163.586751700681,325.4132482993191
+65,AMD | amd ryzen threadripper pro 9985wx,AMD Ryzen Threadripper PRO 9985WX,AMD,2025.0,passmark_single_thread,rf,4486.0,4204.426666666666,281.5733333333337
+66,Apple | apple m4 8 core,Apple M4 8 Core,Apple,2024.0,passmark_single_thread,rf,4485.0,4194.507755102041,290.4922448979587
+69,Intel | intel core ultra 5 245,Intel Core Ultra 5 245,Intel,2025.0,passmark_single_thread,rf,4466.0,4029.6484013605445,436.35159863945546
+71,AMD | amd ryzen 7 pro 9755x3d,AMD Ryzen 7 PRO 9755X3D,AMD,2026.0,passmark_single_thread,rf,4444.0,4042.9425000000015,401.0574999999985
+72,AMD | amd ryzen threadripper pro 9975wx,AMD Ryzen Threadripper PRO 9975WX,AMD,2025.0,passmark_single_thread,rf,4434.0,4166.214642857143,267.7853571428568
+73,AMD | amd ryzen 7 9800x3d,AMD Ryzen 7 9800X3D,AMD,2024.0,passmark_single_thread,rf,4420.0,4034.60773809524,385.39226190475983
+74,Intel | intel core ultra 5 225,Intel Core Ultra 5 225,Intel,2025.0,passmark_single_thread,rf,4418.0,3715.355918367347,702.6440816326531
+75,Intel | intel core ultra 5 225f,Intel Core Ultra 5 225F,Intel,2025.0,passmark_single_thread,rf,4400.0,3715.355918367347,684.6440816326531
+77,Intel | intel core ultra 7 265t,Intel Core Ultra 7 265T,Intel,2025.0,passmark_single_thread,rf,4393.0,4121.156190476191,271.8438095238089
+78,Intel | intel core ultra 5 235,Intel Core Ultra 5 235,Intel,2025.0,passmark_single_thread,rf,4386.0,3897.7173979591835,488.2826020408165
+79,AMD | amd ryzen 5 9600,AMD Ryzen 5 9600,AMD,2025.0,passmark_single_thread,rf,4379.0,3988.59892857143,390.40107142857005
+81,Intel | intel core ultra 5 235t,Intel Core Ultra 5 235T,Intel,2025.0,passmark_single_thread,rf,4329.0,3826.9248129251714,502.0751870748286
+82,Intel | intel core i9-14900,Intel Core i9-14900,Intel,2024.0,passmark_single_thread,rf,4313.0,4574.846020408162,261.8460204081621
+83,AMD | amd ryzen ai 7 450g,AMD Ryzen AI 7 450G,AMD,2026.0,passmark_single_thread,rf,4309.0,3825.9027118119975,483.0972881880025
+86,Intel | intel core ultra 5 245t,Intel Core Ultra 5 245T,Intel,2025.0,passmark_single_thread,rf,4272.0,3967.500204081634,304.4997959183661
+88,Intel | intel core ultra 5 225t,Intel Core Ultra 5 225T,Intel,2025.0,passmark_single_thread,rf,4258.0,3675.8930272108846,582.1069727891154
+89,AMD | amd ryzen 5 9500f,AMD Ryzen 5 9500F,AMD,2025.0,passmark_single_thread,rf,4257.0,3793.9254931972787,463.0745068027213
+90,Intel | intel core i7-14700f,Intel Core i7-14700F,Intel,2024.0,passmark_single_thread,rf,4255.0,4279.097976190476,24.097976190476402
+92,Intel | intel core i7-14790f,Intel Core i7-14790F,Intel,2025.0,passmark_single_thread,rf,4236.0,2191.645034013606,2044.3549659863938
+93,Intel | intel core i7-14700,Intel Core i7-14700,Intel,2024.0,passmark_single_thread,rf,4232.0,4279.097976190476,47.0979761904764
+96,AMD | amd ryzen ai 7 pro 450g,AMD Ryzen AI 7 PRO 450G,AMD,2026.0,passmark_single_thread,rf,4192.0,3826.028902288188,365.97109771181204
+99,AMD | amd ryzen 9 pro 9965x3d,AMD Ryzen 9 PRO 9965X3D,AMD,2026.0,passmark_single_thread,rf,4169.0,4198.622346938777,29.6223469387769
+101,Intel | intel core i5-14600,Intel Core i5-14600,Intel,2024.0,passmark_single_thread,rf,4161.0,4131.365918367348,29.63408163265194
+109,AMD | amd ryzen ai max+ 388,AMD Ryzen AI Max+ 388,AMD,2025.0,passmark_single_thread,rf,4116.0,3782.289319727891,333.71068027210913
+116,AMD | amd ryzen ai max 385,AMD Ryzen AI Max 385,AMD,2025.0,passmark_single_thread,rf,4072.0,3782.289319727891,289.71068027210913
+117,AMD | amd ryzen ai max+ pro 495,AMD Ryzen AI Max+ PRO 495,AMD,2026.0,passmark_single_thread,rf,4066.0,4088.3594387755106,22.359438775510625
+118,AMD | amd ryzen ai 5 440g,AMD Ryzen AI 5 440G,AMD,2026.0,passmark_single_thread,rf,4060.0,3553.941445578231,506.0585544217688
+121,AMD | amd ryzen ai max 390,AMD Ryzen AI Max 390,AMD,2025.0,passmark_single_thread,rf,4039.0,3816.841836734694,222.15816326530603
+122,Intel | intel core i9-14900t,Intel Core i9-14900T,Intel,2024.0,passmark_single_thread,rf,4032.0,4284.58761904762,252.58761904762014
+124,AMD | amd ryzen ai max+ 392,AMD Ryzen AI Max+ 392,AMD,2026.0,passmark_single_thread,rf,4026.0,3816.841836734694,209.15816326530603
+130,AMD | amd ryzen ai max pro 385,AMD Ryzen AI Max Pro 385,AMD,2025.0,passmark_single_thread,rf,4000.0,3786.2278911564617,213.77210884353826
+142,Intel | intel core i5-14600t,Intel Core i5-14600T,Intel,2024.0,passmark_single_thread,rf,3752.0,4002.654880952381,250.65488095238106
+143,AMD | amd ryzen 7 8700f,AMD Ryzen 7 8700F,AMD,2024.0,passmark_single_thread,rf,3872.0,3747.4885714285715,124.5114285714285
+144,AMD | amd ryzen 7 8700g,AMD Ryzen 7 8700G,AMD,2024.0,passmark_single_thread,rf,3920.0,3887.5634260977117,32.43657390228827
+149,Intel | intel core i5-14500t,Intel Core i5-14500T,Intel,2024.0,passmark_single_thread,rf,3736.0,3705.6515136054422,30.348486394557767
+151,Intel | intel core i5-14500,Intel Core i5-14500,Intel,2024.0,passmark_single_thread,rf,3924.0,3935.140068027211,11.140068027210873
+153,Intel | intel core i3-14100f,Intel Core i3-14100F,Intel,2024.0,passmark_single_thread,rf,3774.0,3607.118871366728,166.88112863327206
+154,Intel | intel core i3-14100,Intel Core i3-14100,Intel,2024.0,passmark_single_thread,rf,3763.0,3607.118871366728,155.88112863327206
+155,Intel | intel core i5-14400f,Intel Core i5-14400F,Intel,2024.0,passmark_single_thread,rf,3700.0,3646.255487012987,53.74451298701297
+159,Intel | intel core i5-14400,Intel Core i5-14400,Intel,2024.0,passmark_single_thread,rf,3740.0,3646.255487012987,93.74451298701297
+167,AMD | amd ryzen 5 5600gt,AMD Ryzen 5 5600GT,AMD,2024.0,passmark_single_thread,rf,3332.0,3363.6798639455787,31.679863945578745
+168,AMD | amd ryzen 7 5700x3d,AMD Ryzen 7 5700X3D,AMD,2024.0,passmark_single_thread,rf,2969.0,3016.5714285714275,47.57142857142753
+171,AMD | amd a10-6790b apu,AMD A10-6790B APU,AMD,2025.0,passmark_single_thread,rf,779.0,2186.7026530612247,1407.7026530612247
+172,AMD | amd ryzen 3 pro 5355g,AMD Ryzen 3 PRO 5355G,AMD,2024.0,passmark_single_thread,rf,3096.0,3108.3403061224485,12.34030612244851
+173,AMD | amd ryzen 3 pro 5355ge,AMD Ryzen 3 PRO 5355GE,AMD,2024.0,passmark_single_thread,rf,3089.0,3099.3926077097503,10.392607709750337
+175,AMD | amd ryzen 5 5500x3d,AMD Ryzen 5 5500X3D,AMD,2025.0,passmark_single_thread,rf,2932.0,2801.7564965986394,130.2435034013606
+176,AMD | amd ryzen 5 5600f,AMD Ryzen 5 5600F,AMD,2025.0,passmark_single_thread,rf,2872.0,2798.1162585034012,73.88374149659876
+177,AMD | amd ryzen 5 5600xt,AMD Ryzen 5 5600XT,AMD,2024.0,passmark_single_thread,rf,3467.0,3423.0435374149656,43.95646258503439
+178,AMD | amd ryzen 5 7400,AMD Ryzen 5 7400,AMD,2025.0,passmark_single_thread,rf,3311.0,3267.6298979591834,43.37010204081662
+179,AMD | amd ryzen 5 7400f,AMD Ryzen 5 7400F,AMD,2025.0,passmark_single_thread,rf,3681.0,3561.3054421768707,119.69455782312934
+180,AMD | amd ryzen 5 7500,AMD Ryzen 5 7500,AMD,2026.0,passmark_single_thread,rf,3813.0,3808.7409353741496,4.259064625850442
+181,AMD | amd ryzen 5 7500x3d,AMD Ryzen 5 7500X3D,AMD,2025.0,passmark_single_thread,rf,3501.0,3402.185102040816,98.81489795918378
+182,AMD | amd ryzen 5 pro 7445,AMD Ryzen 5 PRO 7445,AMD,2025.0,passmark_single_thread,rf,3411.0,3277.445850340136,133.55414965986392
+183,AMD | amd ryzen 7 7700x3d,AMD Ryzen 7 7700X3D,AMD,2026.0,passmark_single_thread,rf,3546.0,3477.1131292517007,68.88687074829932
+184,AMD | amd ryzen 7 pro 5755g,AMD Ryzen 7 PRO 5755G,AMD,2024.0,passmark_single_thread,rf,3366.0,3419.1726530612236,53.17265306122363
+185,AMD | amd ryzen 7 pro 5755ge,AMD Ryzen 7 PRO 5755GE,AMD,2024.0,passmark_single_thread,rf,3353.0,3397.3673356009067,44.3673356009067
+186,AMD | amd ryzen ai 5 pro 435g,AMD Ryzen AI 5 PRO 435G,AMD,2026.0,passmark_single_thread,rf,3829.0,3340.727210884354,488.272789115646
+188,Intel | intel 300t,Intel 300T,Intel,2024.0,passmark_single_thread,rf,2702.0,1937.8397108843537,764.1602891156463
+189,Intel | intel core 5 120,Intel Core 5 120,Intel,2025.0,passmark_single_thread,rf,3588.0,2191.645034013606,1396.3549659863938
+190,Intel | intel core 5 120f,Intel Core 5 120F,Intel,2025.0,passmark_single_thread,rf,3636.0,2338.2162244897963,1297.7837755102037
+192,Intel | intel pentium g6952 @ 2.80ghz,Intel Pentium G6952 @ 2.80GHz,Intel,2026.0,passmark_single_thread,rf,765.0,2191.645034013606,1426.6450340136062
+266,AMD | amd ryzen 7 5700,AMD Ryzen 7 5700,AMD,2024.0,passmark_single_thread,rf,3299.0,3394.1239115646254,95.12391156462536
+1,Apple | apple m6 12 core,Apple M6 12 Core,Apple,2026.0,passmark_multi_core,mean,35626.0,8838.798663324978,26787.20133667502
+2,Apple | apple m5 ultra 36 core,Apple M5 Ultra 36 Core,Apple,2026.0,passmark_multi_core,mean,86618.0,8838.798663324978,77779.20133667502
+3,Apple | apple m5 ultra 30 core,Apple M5 Ultra 30 Core,Apple,2026.0,passmark_multi_core,mean,75299.0,8838.798663324978,66460.20133667502
+4,Apple | apple m5 max 18 core,Apple M5 Max 18 Core,Apple,2026.0,passmark_multi_core,mean,57678.0,8838.798663324978,48839.20133667502
+5,Apple | apple m5 pro 18 core,Apple M5 Pro 18 Core,Apple,2026.0,passmark_multi_core,mean,57403.0,8838.798663324978,48564.20133667502
+6,Apple | apple m5 pro 15 core,Apple M5 Pro 15 Core,Apple,2026.0,passmark_multi_core,mean,49136.0,8838.798663324978,40297.20133667502
+8,Apple | apple m3 ultra 28 core,Apple M3 Ultra 28 Core,Apple,2025.0,passmark_multi_core,mean,68615.0,8838.798663324978,59776.20133667502
+9,Intel | intel core ultra 9 285k,Intel Core Ultra 9 285K,Intel,2024.0,passmark_multi_core,mean,67223.0,8838.798663324978,58384.20133667502
+10,Intel | intel core ultra 7 270k plus,Intel Core Ultra 7 270K Plus,Intel,2026.0,passmark_multi_core,mean,68510.0,8838.798663324978,59671.20133667502
+11,Apple | apple m3 ultra 32 core,Apple M3 Ultra 32 Core,Apple,2025.0,passmark_multi_core,mean,72850.0,8838.798663324978,64011.20133667502
+12,Intel | intel core ultra 7 265k,Intel Core Ultra 7 265K,Intel,2024.0,passmark_multi_core,mean,58562.0,8838.798663324978,49723.20133667502
+13,Intel | intel core ultra 7 265kf,Intel Core Ultra 7 265KF,Intel,2024.0,passmark_multi_core,mean,58415.0,8838.798663324978,49576.20133667502
+14,Intel | intel core ultra 9 285,Intel Core Ultra 9 285,Intel,2025.0,passmark_multi_core,mean,57882.0,8838.798663324978,49043.20133667502
+15,Intel | intel core ultra 9 290k plus,Intel Core Ultra 9 290K Plus,Intel,2026.0,passmark_multi_core,mean,60860.0,8838.798663324978,52021.20133667502
+16,Intel | intel core i9-14900ks,Intel Core i9-14900KS,Intel,2024.0,passmark_multi_core,mean,59782.0,8838.798663324978,50943.20133667502
+18,Intel | intel core ultra 5 250kf plus,Intel Core Ultra 5 250KF Plus,Intel,2026.0,passmark_multi_core,mean,50937.0,8838.798663324978,42098.20133667502
+19,Intel | intel core ultra 7 265f,Intel Core Ultra 7 265F,Intel,2025.0,passmark_multi_core,mean,49584.0,8838.798663324978,40745.20133667502
+20,Intel | intel core ultra 5 250k plus,Intel Core Ultra 5 250K Plus,Intel,2026.0,passmark_multi_core,mean,51539.0,8838.798663324978,42700.20133667502
+22,AMD | amd ryzen 9 9950x3d,AMD Ryzen 9 9950X3D,AMD,2025.0,passmark_multi_core,mean,70111.0,8838.798663324978,61272.20133667502
+23,AMD | amd ryzen 9 9950x,AMD Ryzen 9 9950X,AMD,2024.0,passmark_multi_core,mean,65676.0,8838.798663324978,56837.20133667502
+24,Intel | intel core ultra 5 245kf,Intel Core Ultra 5 245KF,Intel,2024.0,passmark_multi_core,mean,43008.0,8838.798663324978,34169.20133667502
+26,Intel | intel core ultra 5 245k,Intel Core Ultra 5 245K,Intel,2024.0,passmark_multi_core,mean,42967.0,8838.798663324978,34128.20133667502
+27,AMD | amd ryzen 7 9850x3d,AMD Ryzen 7 9850X3D,AMD,2026.0,passmark_multi_core,mean,41322.0,8838.798663324978,32483.20133667502
+31,AMD | amd ryzen 9 9950x3d2,AMD Ryzen 9 9950X3D2,AMD,2026.0,passmark_multi_core,mean,72122.0,8838.798663324978,63283.20133667502
+32,AMD | amd ryzen 9 9900x,AMD Ryzen 9 9900X,AMD,2024.0,passmark_multi_core,mean,54273.0,8838.798663324978,45434.20133667502
+33,AMD | amd ryzen 9 pro 9965,AMD Ryzen 9 PRO 9965,AMD,2026.0,passmark_multi_core,mean,64652.0,8838.798663324978,55813.20133667502
+34,AMD | amd ryzen 7 9700f,AMD Ryzen 7 9700F,AMD,2025.0,passmark_multi_core,mean,35515.0,8838.798663324978,26676.20133667502
+35,AMD | amd ryzen 7 9700x,AMD Ryzen 7 9700X,AMD,2024.0,passmark_multi_core,mean,36911.0,8838.798663324978,28072.20133667502
+36,AMD | amd ryzen 5 pro 9655,AMD Ryzen 5 PRO 9655,AMD,2026.0,passmark_multi_core,mean,31751.0,8838.798663324978,22912.20133667502
+37,Apple | apple m4 max 14 core,Apple M4 Max 14 Core,Apple,2025.0,passmark_multi_core,mean,38353.0,8838.798663324978,29514.20133667502
+38,AMD | amd ryzen 9 9900x3d,AMD Ryzen 9 9900X3D,AMD,2025.0,passmark_multi_core,mean,56034.0,8838.798663324978,47195.20133667502
+39,AMD | amd ryzen 9 pro 9945,AMD Ryzen 9 PRO 9945,AMD,2025.0,passmark_multi_core,mean,48664.0,8838.798663324978,39825.20133667502
+40,AMD | amd ryzen 7 pro 9755,AMD Ryzen 7 PRO 9755,AMD,2026.0,passmark_multi_core,mean,38294.0,8838.798663324978,29455.20133667502
+41,Intel | intel core ultra 7 265,Intel Core Ultra 7 265,Intel,2025.0,passmark_multi_core,mean,48287.0,8838.798663324978,39448.20133667502
+42,AMD | amd ryzen 9 pro 9955,AMD Ryzen 9 PRO 9955,AMD,2026.0,passmark_multi_core,mean,53780.0,8838.798663324978,44941.20133667502
+43,Intel | intel core ultra 9 285t,Intel Core Ultra 9 285T,Intel,2025.0,passmark_multi_core,mean,39497.0,8838.798663324978,30658.20133667502
+45,Apple | apple m4 max 16 core,Apple M4 Max 16 Core,Apple,2025.0,passmark_multi_core,mean,43842.0,8838.798663324978,35003.20133667502
+46,AMD | amd ryzen threadripper 9960x,AMD Ryzen Threadripper 9960X,AMD,2025.0,passmark_multi_core,mean,92398.0,8838.798663324978,83559.20133667502
+47,AMD | amd ryzen threadripper pro 9945wx,AMD Ryzen Threadripper PRO 9945WX,AMD,2025.0,passmark_multi_core,mean,55916.0,8838.798663324978,47077.20133667502
+48,Intel | intel core ultra 3 205,Intel Core Ultra 3 205,Intel,2026.0,passmark_multi_core,mean,26082.0,8838.798663324978,17243.20133667502
+49,AMD | amd ryzen 5 pro 9645,AMD Ryzen 5 PRO 9645,AMD,2025.0,passmark_multi_core,mean,30512.0,8838.798663324978,21673.20133667502
+50,AMD | amd ryzen 5 9600x,AMD Ryzen 5 9600X,AMD,2024.0,passmark_multi_core,mean,30004.0,8838.798663324978,21165.20133667502
+51,Intel | intel core ultra 5 235a,Intel Core Ultra 5 235A,Intel,2025.0,passmark_multi_core,mean,38392.0,8838.798663324978,29553.20133667502
+52,AMD | amd ryzen threadripper 9980x,AMD Ryzen Threadripper 9980X,AMD,2025.0,passmark_multi_core,mean,143623.0,8838.798663324978,134784.20133667503
+54,AMD | amd ryzen threadripper 9970x,AMD Ryzen Threadripper 9970X,AMD,2025.0,passmark_multi_core,mean,107339.0,8838.798663324978,98500.20133667502
+55,Apple | apple m4 pro 12 core,Apple M4 Pro 12 Core,Apple,2024.0,passmark_multi_core,mean,32677.0,8838.798663324978,23838.20133667502
+56,Intel | intel core ultra 5 230f,Intel Core Ultra 5 230F,Intel,2025.0,passmark_multi_core,mean,32145.0,8838.798663324978,23306.20133667502
+57,Apple | apple m4 pro 14 core,Apple M4 Pro 14 Core,Apple,2024.0,passmark_multi_core,mean,37927.0,8838.798663324978,29088.20133667502
+58,AMD | amd ryzen 7 pro 9745,AMD Ryzen 7 PRO 9745,AMD,2025.0,passmark_multi_core,mean,36788.0,8838.798663324978,27949.20133667502
+59,AMD | amd ryzen threadripper pro 9995wx,AMD Ryzen Threadripper PRO 9995WX,AMD,2025.0,passmark_multi_core,mean,171059.0,8838.798663324978,162220.20133667503
+60,AMD | amd ryzen threadripper pro 9965wx,AMD Ryzen Threadripper PRO 9965WX,AMD,2025.0,passmark_multi_core,mean,92161.0,8838.798663324978,83322.20133667502
+61,AMD | amd ryzen threadripper pro 9955wx,AMD Ryzen Threadripper PRO 9955WX,AMD,2025.0,passmark_multi_core,mean,66488.0,8838.798663324978,57649.20133667502
+62,Intel | intel core i9-14900f,Intel Core i9-14900F,Intel,2024.0,passmark_multi_core,mean,46405.0,8838.798663324978,37566.20133667502
+64,Apple | apple m4 10 core,Apple M4 10 Core,Apple,2024.0,passmark_multi_core,mean,23545.0,8838.798663324978,14706.201336675022
+65,AMD | amd ryzen threadripper pro 9985wx,AMD Ryzen Threadripper PRO 9985WX,AMD,2025.0,passmark_multi_core,mean,150121.0,8838.798663324978,141282.20133667503
+66,Apple | apple m4 8 core,Apple M4 8 Core,Apple,2024.0,passmark_multi_core,mean,20702.0,8838.798663324978,11863.201336675022
+69,Intel | intel core ultra 5 245,Intel Core Ultra 5 245,Intel,2025.0,passmark_multi_core,mean,39800.0,8838.798663324978,30961.20133667502
+71,AMD | amd ryzen 7 pro 9755x3d,AMD Ryzen 7 PRO 9755X3D,AMD,2026.0,passmark_multi_core,mean,40117.0,8838.798663324978,31278.20133667502
+72,AMD | amd ryzen threadripper pro 9975wx,AMD Ryzen Threadripper PRO 9975WX,AMD,2025.0,passmark_multi_core,mean,105516.0,8838.798663324978,96677.20133667502
+73,AMD | amd ryzen 7 9800x3d,AMD Ryzen 7 9800X3D,AMD,2024.0,passmark_multi_core,mean,39910.0,8838.798663324978,31071.20133667502
+74,Intel | intel core ultra 5 225,Intel Core Ultra 5 225,Intel,2025.0,passmark_multi_core,mean,30365.0,8838.798663324978,21526.20133667502
+75,Intel | intel core ultra 5 225f,Intel Core Ultra 5 225F,Intel,2025.0,passmark_multi_core,mean,30926.0,8838.798663324978,22087.20133667502
+77,Intel | intel core ultra 7 265t,Intel Core Ultra 7 265T,Intel,2025.0,passmark_multi_core,mean,37508.0,8838.798663324978,28669.20133667502
+78,Intel | intel core ultra 5 235,Intel Core Ultra 5 235,Intel,2025.0,passmark_multi_core,mean,36513.0,8838.798663324978,27674.20133667502
+79,AMD | amd ryzen 5 9600,AMD Ryzen 5 9600,AMD,2025.0,passmark_multi_core,mean,29263.0,8838.798663324978,20424.20133667502
+81,Intel | intel core ultra 5 235t,Intel Core Ultra 5 235T,Intel,2025.0,passmark_multi_core,mean,30773.0,8838.798663324978,21934.20133667502
+82,Intel | intel core i9-14900,Intel Core i9-14900,Intel,2024.0,passmark_multi_core,mean,44374.0,8838.798663324978,35535.20133667502
+83,AMD | amd ryzen ai 7 450g,AMD Ryzen AI 7 450G,AMD,2026.0,passmark_multi_core,mean,30422.0,8838.798663324978,21583.20133667502
+86,Intel | intel core ultra 5 245t,Intel Core Ultra 5 245T,Intel,2025.0,passmark_multi_core,mean,29950.0,8838.798663324978,21111.20133667502
+88,Intel | intel core ultra 5 225t,Intel Core Ultra 5 225T,Intel,2025.0,passmark_multi_core,mean,25769.0,8838.798663324978,16930.20133667502
+89,AMD | amd ryzen 5 9500f,AMD Ryzen 5 9500F,AMD,2025.0,passmark_multi_core,mean,28164.0,8838.798663324978,19325.20133667502
+90,Intel | intel core i7-14700f,Intel Core i7-14700F,Intel,2024.0,passmark_multi_core,mean,41224.0,8838.798663324978,32385.20133667502
+92,Intel | intel core i7-14790f,Intel Core i7-14790F,Intel,2025.0,passmark_multi_core,mean,40618.0,8838.798663324978,31779.20133667502
+93,Intel | intel core i7-14700,Intel Core i7-14700,Intel,2024.0,passmark_multi_core,mean,40150.0,8838.798663324978,31311.20133667502
+96,AMD | amd ryzen ai 7 pro 450g,AMD Ryzen AI 7 PRO 450G,AMD,2026.0,passmark_multi_core,mean,29358.0,8838.798663324978,20519.20133667502
+99,AMD | amd ryzen 9 pro 9965x3d,AMD Ryzen 9 PRO 9965X3D,AMD,2026.0,passmark_multi_core,mean,62431.0,8838.798663324978,53592.20133667502
+101,Intel | intel core i5-14600,Intel Core i5-14600,Intel,2024.0,passmark_multi_core,mean,35746.0,8838.798663324978,26907.20133667502
+109,AMD | amd ryzen ai max+ 388,AMD Ryzen AI Max+ 388,AMD,2025.0,passmark_multi_core,mean,33307.0,8838.798663324978,24468.20133667502
+116,AMD | amd ryzen ai max 385,AMD Ryzen AI Max 385,AMD,2025.0,passmark_multi_core,mean,33726.0,8838.798663324978,24887.20133667502
+117,AMD | amd ryzen ai max+ pro 495,AMD Ryzen AI Max+ PRO 495,AMD,2026.0,passmark_multi_core,mean,55040.0,8838.798663324978,46201.20133667502
+118,AMD | amd ryzen ai 5 440g,AMD Ryzen AI 5 440G,AMD,2026.0,passmark_multi_core,mean,23487.0,8838.798663324978,14648.201336675022
+121,AMD | amd ryzen ai max 390,AMD Ryzen AI Max 390,AMD,2025.0,passmark_multi_core,mean,41879.0,8838.798663324978,33040.20133667502
+122,Intel | intel core i9-14900t,Intel Core i9-14900T,Intel,2024.0,passmark_multi_core,mean,35794.0,8838.798663324978,26955.20133667502
+124,AMD | amd ryzen ai max+ 392,AMD Ryzen AI Max+ 392,AMD,2026.0,passmark_multi_core,mean,45943.0,8838.798663324978,37104.20133667502
+130,AMD | amd ryzen ai max pro 385,AMD Ryzen AI Max Pro 385,AMD,2025.0,passmark_multi_core,mean,31858.0,8838.798663324978,23019.20133667502
+142,Intel | intel core i5-14600t,Intel Core i5-14600T,Intel,2024.0,passmark_multi_core,mean,26457.0,8838.798663324978,17618.20133667502
+143,AMD | amd ryzen 7 8700f,AMD Ryzen 7 8700F,AMD,2024.0,passmark_multi_core,mean,30813.0,8838.798663324978,21974.20133667502
+144,AMD | amd ryzen 7 8700g,AMD Ryzen 7 8700G,AMD,2024.0,passmark_multi_core,mean,31461.0,8838.798663324978,22622.20133667502
+149,Intel | intel core i5-14500t,Intel Core i5-14500T,Intel,2024.0,passmark_multi_core,mean,22804.0,8838.798663324978,13965.201336675022
+151,Intel | intel core i5-14500,Intel Core i5-14500,Intel,2024.0,passmark_multi_core,mean,30424.0,8838.798663324978,21585.20133667502
+153,Intel | intel core i3-14100f,Intel Core i3-14100F,Intel,2024.0,passmark_multi_core,mean,15399.0,8838.798663324978,6560.201336675022
+154,Intel | intel core i3-14100,Intel Core i3-14100,Intel,2024.0,passmark_multi_core,mean,15107.0,8838.798663324978,6268.201336675022
+155,Intel | intel core i5-14400f,Intel Core i5-14400F,Intel,2024.0,passmark_multi_core,mean,25381.0,8838.798663324978,16542.20133667502
+159,Intel | intel core i5-14400,Intel Core i5-14400,Intel,2024.0,passmark_multi_core,mean,24934.0,8838.798663324978,16095.201336675022
+167,AMD | amd ryzen 5 5600gt,AMD Ryzen 5 5600GT,AMD,2024.0,passmark_multi_core,mean,20066.0,8838.798663324978,11227.201336675022
+168,AMD | amd ryzen 7 5700x3d,AMD Ryzen 7 5700X3D,AMD,2024.0,passmark_multi_core,mean,26307.0,8838.798663324978,17468.20133667502
+171,AMD | amd a10-6790b apu,AMD A10-6790B APU,AMD,2025.0,passmark_multi_core,mean,1515.0,8838.798663324978,7323.798663324978
+172,AMD | amd ryzen 3 pro 5355g,AMD Ryzen 3 PRO 5355G,AMD,2024.0,passmark_multi_core,mean,14033.0,8838.798663324978,5194.201336675022
+173,AMD | amd ryzen 3 pro 5355ge,AMD Ryzen 3 PRO 5355GE,AMD,2024.0,passmark_multi_core,mean,12761.0,8838.798663324978,3922.2013366750216
+175,AMD | amd ryzen 5 5500x3d,AMD Ryzen 5 5500X3D,AMD,2025.0,passmark_multi_core,mean,20271.0,8838.798663324978,11432.201336675022
+176,AMD | amd ryzen 5 5600f,AMD Ryzen 5 5600F,AMD,2025.0,passmark_multi_core,mean,19236.0,8838.798663324978,10397.201336675022
+177,AMD | amd ryzen 5 5600xt,AMD Ryzen 5 5600XT,AMD,2024.0,passmark_multi_core,mean,22261.0,8838.798663324978,13422.201336675022
+178,AMD | amd ryzen 5 7400,AMD Ryzen 5 7400,AMD,2025.0,passmark_multi_core,mean,22229.0,8838.798663324978,13390.201336675022
+179,AMD | amd ryzen 5 7400f,AMD Ryzen 5 7400F,AMD,2025.0,passmark_multi_core,mean,25643.0,8838.798663324978,16804.20133667502
+180,AMD | amd ryzen 5 7500,AMD Ryzen 5 7500,AMD,2026.0,passmark_multi_core,mean,26882.0,8838.798663324978,18043.20133667502
+181,AMD | amd ryzen 5 7500x3d,AMD Ryzen 5 7500X3D,AMD,2025.0,passmark_multi_core,mean,25024.0,8838.798663324978,16185.201336675022
+182,AMD | amd ryzen 5 pro 7445,AMD Ryzen 5 PRO 7445,AMD,2025.0,passmark_multi_core,mean,22819.0,8838.798663324978,13980.201336675022
+183,AMD | amd ryzen 7 7700x3d,AMD Ryzen 7 7700X3D,AMD,2026.0,passmark_multi_core,mean,32775.0,8838.798663324978,23936.20133667502
+184,AMD | amd ryzen 7 pro 5755g,AMD Ryzen 7 PRO 5755G,AMD,2024.0,passmark_multi_core,mean,23858.0,8838.798663324978,15019.201336675022
+185,AMD | amd ryzen 7 pro 5755ge,AMD Ryzen 7 PRO 5755GE,AMD,2024.0,passmark_multi_core,mean,20870.0,8838.798663324978,12031.201336675022
+186,AMD | amd ryzen ai 5 pro 435g,AMD Ryzen AI 5 PRO 435G,AMD,2026.0,passmark_multi_core,mean,20285.0,8838.798663324978,11446.201336675022
+188,Intel | intel 300t,Intel 300T,Intel,2024.0,passmark_multi_core,mean,5627.0,8838.798663324978,3211.7986633249784
+189,Intel | intel core 5 120,Intel Core 5 120,Intel,2025.0,passmark_multi_core,mean,19127.0,8838.798663324978,10288.201336675022
+190,Intel | intel core 5 120f,Intel Core 5 120F,Intel,2025.0,passmark_multi_core,mean,21477.0,8838.798663324978,12638.201336675022
+192,Intel | intel pentium g6952 @ 2.80ghz,Intel Pentium G6952 @ 2.80GHz,Intel,2026.0,passmark_multi_core,mean,995.0,8838.798663324978,7843.798663324978
+266,AMD | amd ryzen 7 5700,AMD Ryzen 7 5700,AMD,2024.0,passmark_multi_core,mean,24185.0,8838.798663324978,15346.201336675022
+1,Apple | apple m6 12 core,Apple M6 12 Core,Apple,2026.0,passmark_multi_core,rf,35626.0,29066.024642857148,6559.975357142852
+2,Apple | apple m5 ultra 36 core,Apple M5 Ultra 36 Core,Apple,2026.0,passmark_multi_core,rf,86618.0,40060.941884662956,46557.058115337044
+3,Apple | apple m5 ultra 30 core,Apple M5 Ultra 30 Core,Apple,2026.0,passmark_multi_core,rf,75299.0,39973.6790275201,35325.3209724799
+4,Apple | apple m5 max 18 core,Apple M5 Max 18 Core,Apple,2026.0,passmark_multi_core,rf,57678.0,35580.71001700681,22097.289982993192
+5,Apple | apple m5 pro 18 core,Apple M5 Pro 18 Core,Apple,2026.0,passmark_multi_core,rf,57403.0,35580.71001700681,21822.289982993192
+6,Apple | apple m5 pro 15 core,Apple M5 Pro 15 Core,Apple,2026.0,passmark_multi_core,rf,49136.0,31248.857857142862,17887.142142857138
+8,Apple | apple m3 ultra 28 core,Apple M3 Ultra 28 Core,Apple,2025.0,passmark_multi_core,rf,68615.0,39979.78759894867,28635.21240105133
+9,Intel | intel core ultra 9 285k,Intel Core Ultra 9 285K,Intel,2024.0,passmark_multi_core,rf,67223.0,77379.53765306121,10156.537653061212
+10,Intel | intel core ultra 7 270k plus,Intel Core Ultra 7 270K Plus,Intel,2026.0,passmark_multi_core,rf,68510.0,75657.10670068026,7147.106700680262
+11,Apple | apple m3 ultra 32 core,Apple M3 Ultra 32 Core,Apple,2025.0,passmark_multi_core,rf,72850.0,40060.941884662956,32789.058115337044
+12,Intel | intel core ultra 7 265k,Intel Core Ultra 7 265K,Intel,2024.0,passmark_multi_core,rf,58562.0,69885.82931972788,11323.829319727884
+13,Intel | intel core ultra 7 265kf,Intel Core Ultra 7 265KF,Intel,2024.0,passmark_multi_core,rf,58415.0,69885.82931972788,11470.829319727884
+14,Intel | intel core ultra 9 285,Intel Core Ultra 9 285,Intel,2025.0,passmark_multi_core,rf,57882.0,75558.43034013605,17676.430340136052
+15,Intel | intel core ultra 9 290k plus,Intel Core Ultra 9 290K Plus,Intel,2026.0,passmark_multi_core,rf,60860.0,5544.20481292517,55315.79518707483
+16,Intel | intel core i9-14900ks,Intel Core i9-14900KS,Intel,2024.0,passmark_multi_core,rf,59782.0,59035.301536281164,746.6984637188361
+18,Intel | intel core ultra 5 250kf plus,Intel Core Ultra 5 250KF Plus,Intel,2026.0,passmark_multi_core,rf,50937.0,67764.67486394559,16827.67486394559
+19,Intel | intel core ultra 7 265f,Intel Core Ultra 7 265F,Intel,2025.0,passmark_multi_core,rf,49584.0,38794.77204081632,10789.227959183678
+20,Intel | intel core ultra 5 250k plus,Intel Core Ultra 5 250K Plus,Intel,2026.0,passmark_multi_core,rf,51539.0,67764.67486394559,16225.674863945591
+22,AMD | amd ryzen 9 9950x3d,AMD Ryzen 9 9950X3D,AMD,2025.0,passmark_multi_core,rf,70111.0,59333.655334467105,10777.344665532895
+23,AMD | amd ryzen 9 9950x,AMD Ryzen 9 9950X,AMD,2024.0,passmark_multi_core,rf,65676.0,56655.3936111111,9020.606388888897
+24,Intel | intel core ultra 5 245kf,Intel Core Ultra 5 245KF,Intel,2024.0,passmark_multi_core,rf,43008.0,58819.94751700681,15811.94751700681
+26,Intel | intel core ultra 5 245k,Intel Core Ultra 5 245K,Intel,2024.0,passmark_multi_core,rf,42967.0,58743.04156462586,15776.041564625863
+27,AMD | amd ryzen 7 9850x3d,AMD Ryzen 7 9850X3D,AMD,2026.0,passmark_multi_core,rf,41322.0,31663.502993197286,9658.497006802714
+31,AMD | amd ryzen 9 9950x3d2,AMD Ryzen 9 9950X3D2,AMD,2026.0,passmark_multi_core,rf,72122.0,57141.62713718821,14980.37286281179
+32,AMD | amd ryzen 9 9900x,AMD Ryzen 9 9900X,AMD,2024.0,passmark_multi_core,rf,54273.0,49063.693911564624,5209.306088435376
+33,AMD | amd ryzen 9 pro 9965,AMD Ryzen 9 PRO 9965,AMD,2026.0,passmark_multi_core,rf,64652.0,51923.31364512472,12728.68635487528
+34,AMD | amd ryzen 7 9700f,AMD Ryzen 7 9700F,AMD,2025.0,passmark_multi_core,rf,35515.0,31485.488707483,4029.5112925169997
+35,AMD | amd ryzen 7 9700x,AMD Ryzen 7 9700X,AMD,2024.0,passmark_multi_core,rf,36911.0,31485.488707483,5425.511292517
+36,AMD | amd ryzen 5 pro 9655,AMD Ryzen 5 PRO 9655,AMD,2026.0,passmark_multi_core,rf,31751.0,28072.33739795918,3678.6626020408185
+37,Apple | apple m4 max 14 core,Apple M4 Max 14 Core,Apple,2025.0,passmark_multi_core,rf,38353.0,31248.857857142862,7104.1421428571375
+38,AMD | amd ryzen 9 9900x3d,AMD Ryzen 9 9900X3D,AMD,2025.0,passmark_multi_core,rf,56034.0,53704.299523809525,2329.7004761904755
+39,AMD | amd ryzen 9 pro 9945,AMD Ryzen 9 PRO 9945,AMD,2025.0,passmark_multi_core,rf,48664.0,46344.20423469388,2319.7957653061167
+40,AMD | amd ryzen 7 pro 9755,AMD Ryzen 7 PRO 9755,AMD,2026.0,passmark_multi_core,rf,38294.0,31393.810476190483,6900.189523809517
+41,Intel | intel core ultra 7 265,Intel Core Ultra 7 265,Intel,2025.0,passmark_multi_core,rf,48287.0,38794.77204081632,9492.227959183678
+42,AMD | amd ryzen 9 pro 9955,AMD Ryzen 9 PRO 9955,AMD,2026.0,passmark_multi_core,rf,53780.0,46896.91426870749,6883.085731292507
+43,Intel | intel core ultra 9 285t,Intel Core Ultra 9 285T,Intel,2025.0,passmark_multi_core,rf,39497.0,45528.450153061225,6031.450153061225
+45,Apple | apple m4 max 16 core,Apple M4 Max 16 Core,Apple,2025.0,passmark_multi_core,rf,43842.0,34271.701326530616,9570.298673469384
+46,AMD | amd ryzen threadripper 9960x,AMD Ryzen Threadripper 9960X,AMD,2025.0,passmark_multi_core,rf,92398.0,83542.03479591837,8855.965204081629
+47,AMD | amd ryzen threadripper pro 9945wx,AMD Ryzen Threadripper PRO 9945WX,AMD,2025.0,passmark_multi_core,rf,55916.0,51822.572585034,4093.4274149659977
+48,Intel | intel core ultra 3 205,Intel Core Ultra 3 205,Intel,2026.0,passmark_multi_core,rf,26082.0,5544.20481292517,20537.79518707483
+49,AMD | amd ryzen 5 pro 9645,AMD Ryzen 5 PRO 9645,AMD,2025.0,passmark_multi_core,rf,30512.0,27926.01136054422,2585.98863945578
+50,AMD | amd ryzen 5 9600x,AMD Ryzen 5 9600X,AMD,2024.0,passmark_multi_core,rf,30004.0,28049.442380952383,1954.5576190476168
+51,Intel | intel core ultra 5 235a,Intel Core Ultra 5 235A,Intel,2025.0,passmark_multi_core,rf,38392.0,31577.051785714284,6814.948214285716
+52,AMD | amd ryzen threadripper 9980x,AMD Ryzen Threadripper 9980X,AMD,2025.0,passmark_multi_core,rf,143623.0,121200.72659863943,22422.273401360566
+54,AMD | amd ryzen threadripper 9970x,AMD Ryzen Threadripper 9970X,AMD,2025.0,passmark_multi_core,rf,107339.0,91827.30020408165,15511.69979591835
+55,Apple | apple m4 pro 12 core,Apple M4 Pro 12 Core,Apple,2024.0,passmark_multi_core,rf,32677.0,29066.024642857148,3610.975357142852
+56,Intel | intel core ultra 5 230f,Intel Core Ultra 5 230F,Intel,2025.0,passmark_multi_core,rf,32145.0,5544.20481292517,26600.79518707483
+57,Apple | apple m4 pro 14 core,Apple M4 Pro 14 Core,Apple,2024.0,passmark_multi_core,rf,37927.0,31248.857857142862,6678.1421428571375
+58,AMD | amd ryzen 7 pro 9745,AMD Ryzen 7 PRO 9745,AMD,2025.0,passmark_multi_core,rf,36788.0,31144.64989795919,5643.350102040811
+59,AMD | amd ryzen threadripper pro 9995wx,AMD Ryzen Threadripper PRO 9995WX,AMD,2025.0,passmark_multi_core,rf,171059.0,120898.94639455783,50160.05360544217
+60,AMD | amd ryzen threadripper pro 9965wx,AMD Ryzen Threadripper PRO 9965WX,AMD,2025.0,passmark_multi_core,rf,92161.0,84357.2312585034,7803.768741496606
+61,AMD | amd ryzen threadripper pro 9955wx,AMD Ryzen Threadripper PRO 9955WX,AMD,2025.0,passmark_multi_core,rf,66488.0,57389.513219954635,9098.486780045365
+62,Intel | intel core i9-14900f,Intel Core i9-14900F,Intel,2024.0,passmark_multi_core,rf,46405.0,52444.201666666675,6039.201666666675
+64,Apple | apple m4 10 core,Apple M4 10 Core,Apple,2024.0,passmark_multi_core,rf,23545.0,20400.33890022676,3144.6610997732387
+65,AMD | amd ryzen threadripper pro 9985wx,AMD Ryzen Threadripper PRO 9985WX,AMD,2025.0,passmark_multi_core,rf,150121.0,121800.38782312926,28320.612176870738
+66,Apple | apple m4 8 core,Apple M4 8 Core,Apple,2024.0,passmark_multi_core,rf,20702.0,19223.35914965987,1478.640850340129
+69,Intel | intel core ultra 5 245,Intel Core Ultra 5 245,Intel,2025.0,passmark_multi_core,rf,39800.0,33742.43047619048,6057.569523809521
+71,AMD | amd ryzen 7 pro 9755x3d,AMD Ryzen 7 PRO 9755X3D,AMD,2026.0,passmark_multi_core,rf,40117.0,31257.785612244905,8859.214387755095
+72,AMD | amd ryzen threadripper pro 9975wx,AMD Ryzen Threadripper PRO 9975WX,AMD,2025.0,passmark_multi_core,rf,105516.0,92553.7288095238,12962.271190476196
+73,AMD | amd ryzen 7 9800x3d,AMD Ryzen 7 9800X3D,AMD,2024.0,passmark_multi_core,rf,39910.0,31429.651802721095,8480.348197278905
+74,Intel | intel core ultra 5 225,Intel Core Ultra 5 225,Intel,2025.0,passmark_multi_core,rf,30365.0,23131.459557823124,7233.540442176876
+75,Intel | intel core ultra 5 225f,Intel Core Ultra 5 225F,Intel,2025.0,passmark_multi_core,rf,30926.0,23131.459557823124,7794.540442176876
+77,Intel | intel core ultra 7 265t,Intel Core Ultra 7 265T,Intel,2025.0,passmark_multi_core,rf,37508.0,36765.46469387755,742.5353061224523
+78,Intel | intel core ultra 5 235,Intel Core Ultra 5 235,Intel,2025.0,passmark_multi_core,rf,36513.0,31577.051785714284,4935.948214285716
+79,AMD | amd ryzen 5 9600,AMD Ryzen 5 9600,AMD,2025.0,passmark_multi_core,rf,29263.0,28051.15666666667,1211.8433333333305
+81,Intel | intel core ultra 5 235t,Intel Core Ultra 5 235T,Intel,2025.0,passmark_multi_core,rf,30773.0,30287.472244897952,485.5277551020481
+82,Intel | intel core i9-14900,Intel Core i9-14900,Intel,2024.0,passmark_multi_core,rf,44374.0,52444.201666666675,8070.201666666675
+83,AMD | amd ryzen ai 7 450g,AMD Ryzen AI 7 450G,AMD,2026.0,passmark_multi_core,rf,30422.0,25270.536553287984,5151.463446712016
+86,Intel | intel core ultra 5 245t,Intel Core Ultra 5 245T,Intel,2025.0,passmark_multi_core,rf,29950.0,32647.638095238093,2697.6380952380932
+88,Intel | intel core ultra 5 225t,Intel Core Ultra 5 225T,Intel,2025.0,passmark_multi_core,rf,25769.0,22462.131496598642,3306.868503401358
+89,AMD | amd ryzen 5 9500f,AMD Ryzen 5 9500F,AMD,2025.0,passmark_multi_core,rf,28164.0,26937.368333333336,1226.6316666666644
+90,Intel | intel core i7-14700f,Intel Core i7-14700F,Intel,2024.0,passmark_multi_core,rf,41224.0,46167.08818027211,4943.088180272112
+92,Intel | intel core i7-14790f,Intel Core i7-14790F,Intel,2025.0,passmark_multi_core,rf,40618.0,5544.20481292517,35073.79518707483
+93,Intel | intel core i7-14700,Intel Core i7-14700,Intel,2024.0,passmark_multi_core,rf,40150.0,46167.08818027211,6017.088180272112
+96,AMD | amd ryzen ai 7 pro 450g,AMD Ryzen AI 7 PRO 450G,AMD,2026.0,passmark_multi_core,rf,29358.0,25164.93941043084,4193.060589569159
+99,AMD | amd ryzen 9 pro 9965x3d,AMD Ryzen 9 PRO 9965X3D,AMD,2026.0,passmark_multi_core,rf,62431.0,56478.77179705215,5952.228202947852
+101,Intel | intel core i5-14600,Intel Core i5-14600,Intel,2024.0,passmark_multi_core,rf,35746.0,34336.421020408154,1409.5789795918463
+109,AMD | amd ryzen ai max+ 388,AMD Ryzen AI Max+ 388,AMD,2025.0,passmark_multi_core,rf,33307.0,28046.80278911565,5260.197210884351
+116,AMD | amd ryzen ai max 385,AMD Ryzen AI Max 385,AMD,2025.0,passmark_multi_core,rf,33726.0,28046.80278911565,5679.197210884351
+117,AMD | amd ryzen ai max+ pro 495,AMD Ryzen AI Max+ PRO 495,AMD,2026.0,passmark_multi_core,rf,55040.0,43151.14168367347,11888.858316326528
+118,AMD | amd ryzen ai 5 440g,AMD Ryzen AI 5 440G,AMD,2026.0,passmark_multi_core,rf,23487.0,22500.40761904762,986.5923809523811
+121,AMD | amd ryzen ai max 390,AMD Ryzen AI Max 390,AMD,2025.0,passmark_multi_core,rf,41879.0,36623.15051020408,5255.849489795917
+122,Intel | intel core i9-14900t,Intel Core i9-14900T,Intel,2024.0,passmark_multi_core,rf,35794.0,45322.38943877551,9528.389438775514
+124,AMD | amd ryzen ai max+ 392,AMD Ryzen AI Max+ 392,AMD,2026.0,passmark_multi_core,rf,45943.0,36623.15051020408,9319.849489795917
+130,AMD | amd ryzen ai max pro 385,AMD Ryzen AI Max Pro 385,AMD,2025.0,passmark_multi_core,rf,31858.0,27888.628027210885,3969.371972789115
+142,Intel | intel core i5-14600t,Intel Core i5-14600T,Intel,2024.0,passmark_multi_core,rf,26457.0,31113.083027210872,4656.083027210872
+143,AMD | amd ryzen 7 8700f,AMD Ryzen 7 8700F,AMD,2024.0,passmark_multi_core,rf,30813.0,26371.822301587305,4441.1776984126955
+144,AMD | amd ryzen 7 8700g,AMD Ryzen 7 8700G,AMD,2024.0,passmark_multi_core,rf,31461.0,26543.10087301588,4917.899126984121
+149,Intel | intel core i5-14500t,Intel Core i5-14500T,Intel,2024.0,passmark_multi_core,rf,22804.0,25291.638775510197,2487.638775510197
+151,Intel | intel core i5-14500,Intel Core i5-14500,Intel,2024.0,passmark_multi_core,rf,30424.0,31076.693928571425,652.6939285714252
+153,Intel | intel core i3-14100f,Intel Core i3-14100F,Intel,2024.0,passmark_multi_core,rf,15399.0,13987.610068027208,1411.3899319727916
+154,Intel | intel core i3-14100,Intel Core i3-14100,Intel,2024.0,passmark_multi_core,rf,15107.0,13987.610068027208,1119.3899319727916
+155,Intel | intel core i5-14400f,Intel Core i5-14400F,Intel,2024.0,passmark_multi_core,rf,25381.0,21506.09568027211,3874.9043197278916
+159,Intel | intel core i5-14400,Intel Core i5-14400,Intel,2024.0,passmark_multi_core,rf,24934.0,21506.09568027211,3427.9043197278916
+167,AMD | amd ryzen 5 5600gt,AMD Ryzen 5 5600GT,AMD,2024.0,passmark_multi_core,rf,20066.0,19977.68416099773,88.31583900226906
+168,AMD | amd ryzen 7 5700x3d,AMD Ryzen 7 5700X3D,AMD,2024.0,passmark_multi_core,rf,26307.0,22383.169421768715,3923.8305782312855
+171,AMD | amd a10-6790b apu,AMD A10-6790B APU,AMD,2025.0,passmark_multi_core,rf,1515.0,5604.375884353741,4089.3758843537407
+172,AMD | amd ryzen 3 pro 5355g,AMD Ryzen 3 PRO 5355G,AMD,2024.0,passmark_multi_core,rf,14033.0,12388.847721088436,1644.1522789115643
+173,AMD | amd ryzen 3 pro 5355ge,AMD Ryzen 3 PRO 5355GE,AMD,2024.0,passmark_multi_core,rf,12761.0,12367.400136054423,393.59986394557745
+175,AMD | amd ryzen 5 5500x3d,AMD Ryzen 5 5500X3D,AMD,2025.0,passmark_multi_core,rf,20271.0,19198.817159863942,1072.182840136058
+176,AMD | amd ryzen 5 5600f,AMD Ryzen 5 5600F,AMD,2025.0,passmark_multi_core,rf,19236.0,18900.87494897959,335.1250510204118
+177,AMD | amd ryzen 5 5600xt,AMD Ryzen 5 5600XT,AMD,2024.0,passmark_multi_core,rf,22261.0,22486.455997732435,225.4559977324352
+178,AMD | amd ryzen 5 7400,AMD Ryzen 5 7400,AMD,2025.0,passmark_multi_core,rf,22229.0,21943.155952380952,285.84404761904807
+179,AMD | amd ryzen 5 7400f,AMD Ryzen 5 7400F,AMD,2025.0,passmark_multi_core,rf,25643.0,27155.036972789116,1512.0369727891157
+180,AMD | amd ryzen 5 7500,AMD Ryzen 5 7500,AMD,2026.0,passmark_multi_core,rf,26882.0,28081.707585034015,1199.7075850340152
+181,AMD | amd ryzen 5 7500x3d,AMD Ryzen 5 7500X3D,AMD,2025.0,passmark_multi_core,rf,25024.0,27606.121462585037,2582.121462585037
+182,AMD | amd ryzen 5 pro 7445,AMD Ryzen 5 PRO 7445,AMD,2025.0,passmark_multi_core,rf,22819.0,22031.139285714286,787.8607142857145
+183,AMD | amd ryzen 7 7700x3d,AMD Ryzen 7 7700X3D,AMD,2026.0,passmark_multi_core,rf,32775.0,31214.0630952381,1560.9369047619002
+184,AMD | amd ryzen 7 pro 5755g,AMD Ryzen 7 PRO 5755G,AMD,2024.0,passmark_multi_core,rf,23858.0,23302.525328798187,555.4746712018132
+185,AMD | amd ryzen 7 pro 5755ge,AMD Ryzen 7 PRO 5755GE,AMD,2024.0,passmark_multi_core,rf,20870.0,21019.623628117915,149.62362811791536
+186,AMD | amd ryzen ai 5 pro 435g,AMD Ryzen AI 5 PRO 435G,AMD,2026.0,passmark_multi_core,rf,20285.0,20743.233605442176,458.23360544217576
+188,Intel | intel 300t,Intel 300T,Intel,2024.0,passmark_multi_core,rf,5627.0,3471.34712585034,2155.65287414966
+189,Intel | intel core 5 120,Intel Core 5 120,Intel,2025.0,passmark_multi_core,rf,19127.0,5544.20481292517,13582.79518707483
+190,Intel | intel core 5 120f,Intel Core 5 120F,Intel,2025.0,passmark_multi_core,rf,21477.0,15216.710408163264,6260.289591836736
+192,Intel | intel pentium g6952 @ 2.80ghz,Intel Pentium G6952 @ 2.80GHz,Intel,2026.0,passmark_multi_core,rf,995.0,5544.20481292517,4549.20481292517
+266,AMD | amd ryzen 7 5700,AMD Ryzen 7 5700,AMD,2024.0,passmark_multi_core,rf,24185.0,23957.069920634924,227.93007936507638
+1,Apple | apple m6 12 core,Apple M6 12 Core,Apple,2026.0,geekbench7_single_core,mean,4005.0,1508.8305555555555,2496.1694444444447
+2,Apple | apple m5 ultra 36 core,Apple M5 Ultra 36 Core,Apple,2026.0,geekbench7_single_core,mean,3723.0,1508.8305555555555,2214.1694444444447
+3,Apple | apple m5 ultra 30 core,Apple M5 Ultra 30 Core,Apple,2026.0,geekbench7_single_core,mean,3705.0,1508.8305555555555,2196.1694444444447
+4,Apple | apple m5 max 18 core,Apple M5 Max 18 Core,Apple,2026.0,geekbench7_single_core,mean,3734.0,1508.8305555555555,2225.1694444444447
+5,Apple | apple m5 pro 18 core,Apple M5 Pro 18 Core,Apple,2026.0,geekbench7_single_core,mean,3663.0,1508.8305555555555,2154.1694444444447
+6,Apple | apple m5 pro 15 core,Apple M5 Pro 15 Core,Apple,2026.0,geekbench7_single_core,mean,3673.0,1508.8305555555555,2164.1694444444447
+8,Apple | apple m3 ultra 28 core,Apple M3 Ultra 28 Core,Apple,2025.0,geekbench7_single_core,mean,2923.0,1508.8305555555555,1414.1694444444445
+9,Intel | intel core ultra 9 285k,Intel Core Ultra 9 285K,Intel,2024.0,geekbench7_single_core,mean,2866.0,1508.8305555555555,1357.1694444444445
+10,Intel | intel core ultra 7 270k plus,Intel Core Ultra 7 270K Plus,Intel,2026.0,geekbench7_single_core,mean,2928.0,1508.8305555555555,1419.1694444444445
+11,Apple | apple m3 ultra 32 core,Apple M3 Ultra 32 Core,Apple,2025.0,geekbench7_single_core,mean,2922.0,1508.8305555555555,1413.1694444444445
+12,Intel | intel core ultra 7 265k,Intel Core Ultra 7 265K,Intel,2024.0,geekbench7_single_core,mean,2709.0,1508.8305555555555,1200.1694444444445
+13,Intel | intel core ultra 7 265kf,Intel Core Ultra 7 265KF,Intel,2024.0,geekbench7_single_core,mean,2769.0,1508.8305555555555,1260.1694444444445
+16,Intel | intel core i9-14900ks,Intel Core i9-14900KS,Intel,2024.0,geekbench7_single_core,mean,2791.0,1508.8305555555555,1282.1694444444445
+20,Intel | intel core ultra 5 250k plus,Intel Core Ultra 5 250K Plus,Intel,2026.0,geekbench7_single_core,mean,2746.0,1508.8305555555555,1237.1694444444445
+22,AMD | amd ryzen 9 9950x3d,AMD Ryzen 9 9950X3D,AMD,2025.0,geekbench7_single_core,mean,3076.0,1508.8305555555555,1567.1694444444445
+23,AMD | amd ryzen 9 9950x,AMD Ryzen 9 9950X,AMD,2024.0,geekbench7_single_core,mean,3049.0,1508.8305555555555,1540.1694444444445
+27,AMD | amd ryzen 7 9850x3d,AMD Ryzen 7 9850X3D,AMD,2026.0,geekbench7_single_core,mean,3135.0,1508.8305555555555,1626.1694444444445
+31,AMD | amd ryzen 9 9950x3d2,AMD Ryzen 9 9950X3D2,AMD,2026.0,geekbench7_single_core,mean,3166.0,1508.8305555555555,1657.1694444444445
+32,AMD | amd ryzen 9 9900x,AMD Ryzen 9 9900X,AMD,2024.0,geekbench7_single_core,mean,3014.0,1508.8305555555555,1505.1694444444445
+35,AMD | amd ryzen 7 9700x,AMD Ryzen 7 9700X,AMD,2024.0,geekbench7_single_core,mean,3024.0,1508.8305555555555,1515.1694444444445
+37,Apple | apple m4 max 14 core,Apple M4 Max 14 Core,Apple,2025.0,geekbench7_single_core,mean,3493.0,1508.8305555555555,1984.1694444444445
+38,AMD | amd ryzen 9 9900x3d,AMD Ryzen 9 9900X3D,AMD,2025.0,geekbench7_single_core,mean,3045.0,1508.8305555555555,1536.1694444444445
+45,Apple | apple m4 max 16 core,Apple M4 Max 16 Core,Apple,2025.0,geekbench7_single_core,mean,3499.0,1508.8305555555555,1990.1694444444445
+46,AMD | amd ryzen threadripper 9960x,AMD Ryzen Threadripper 9960X,AMD,2025.0,geekbench7_single_core,mean,2876.0,1508.8305555555555,1367.1694444444445
+50,AMD | amd ryzen 5 9600x,AMD Ryzen 5 9600X,AMD,2024.0,geekbench7_single_core,mean,2923.0,1508.8305555555555,1414.1694444444445
+52,AMD | amd ryzen threadripper 9980x,AMD Ryzen Threadripper 9980X,AMD,2025.0,geekbench7_single_core,mean,2899.0,1508.8305555555555,1390.1694444444445
+54,AMD | amd ryzen threadripper 9970x,AMD Ryzen Threadripper 9970X,AMD,2025.0,geekbench7_single_core,mean,2826.0,1508.8305555555555,1317.1694444444445
+55,Apple | apple m4 pro 12 core,Apple M4 Pro 12 Core,Apple,2024.0,geekbench7_single_core,mean,3324.0,1508.8305555555555,1815.1694444444445
+57,Apple | apple m4 pro 14 core,Apple M4 Pro 14 Core,Apple,2024.0,geekbench7_single_core,mean,3300.0,1508.8305555555555,1791.1694444444445
+59,AMD | amd ryzen threadripper pro 9995wx,AMD Ryzen Threadripper PRO 9995WX,AMD,2025.0,geekbench7_single_core,mean,2520.0,1508.8305555555555,1011.1694444444445
+60,AMD | amd ryzen threadripper pro 9965wx,AMD Ryzen Threadripper PRO 9965WX,AMD,2025.0,geekbench7_single_core,mean,2835.0,1508.8305555555555,1326.1694444444445
+61,AMD | amd ryzen threadripper pro 9955wx,AMD Ryzen Threadripper PRO 9955WX,AMD,2025.0,geekbench7_single_core,mean,2421.0,1508.8305555555555,912.1694444444445
+62,Intel | intel core i9-14900f,Intel Core i9-14900F,Intel,2024.0,geekbench7_single_core,mean,2571.0,1508.8305555555555,1062.1694444444445
+64,Apple | apple m4 10 core,Apple M4 10 Core,Apple,2024.0,geekbench7_single_core,mean,3278.0,1508.8305555555555,1769.1694444444445
+65,AMD | amd ryzen threadripper pro 9985wx,AMD Ryzen Threadripper PRO 9985WX,AMD,2025.0,geekbench7_single_core,mean,2772.0,1508.8305555555555,1263.1694444444445
+66,Apple | apple m4 8 core,Apple M4 8 Core,Apple,2024.0,geekbench7_single_core,mean,3178.0,1508.8305555555555,1669.1694444444445
+72,AMD | amd ryzen threadripper pro 9975wx,AMD Ryzen Threadripper PRO 9975WX,AMD,2025.0,geekbench7_single_core,mean,2893.0,1508.8305555555555,1384.1694444444445
+73,AMD | amd ryzen 7 9800x3d,AMD Ryzen 7 9800X3D,AMD,2024.0,geekbench7_single_core,mean,2961.0,1508.8305555555555,1452.1694444444445
+79,AMD | amd ryzen 5 9600,AMD Ryzen 5 9600,AMD,2025.0,geekbench7_single_core,mean,2710.0,1508.8305555555555,1201.1694444444445
+82,Intel | intel core i9-14900,Intel Core i9-14900,Intel,2024.0,geekbench7_single_core,mean,2488.0,1508.8305555555555,979.1694444444445
+90,Intel | intel core i7-14700f,Intel Core i7-14700F,Intel,2024.0,geekbench7_single_core,mean,2475.0,1508.8305555555555,966.1694444444445
+93,Intel | intel core i7-14700,Intel Core i7-14700,Intel,2024.0,geekbench7_single_core,mean,2389.0,1508.8305555555555,880.1694444444445
+101,Intel | intel core i5-14600,Intel Core i5-14600,Intel,2024.0,geekbench7_single_core,mean,2415.0,1508.8305555555555,906.1694444444445
+109,AMD | amd ryzen ai max+ 388,AMD Ryzen AI Max+ 388,AMD,2025.0,geekbench7_single_core,mean,2341.0,1508.8305555555555,832.1694444444445
+116,AMD | amd ryzen ai max 385,AMD Ryzen AI Max 385,AMD,2025.0,geekbench7_single_core,mean,2329.0,1508.8305555555555,820.1694444444445
+121,AMD | amd ryzen ai max 390,AMD Ryzen AI Max 390,AMD,2025.0,geekbench7_single_core,mean,2264.0,1508.8305555555555,755.1694444444445
+124,AMD | amd ryzen ai max+ 392,AMD Ryzen AI Max+ 392,AMD,2026.0,geekbench7_single_core,mean,2488.0,1508.8305555555555,979.1694444444445
+133,Apple | apple m6 10 core,Apple M6 10 Core,Apple,2026.0,geekbench7_single_core,mean,3910.0,1508.8305555555555,2401.1694444444447
+142,Intel | intel core i5-14600t,Intel Core i5-14600T,Intel,2024.0,geekbench7_single_core,mean,2362.0,1508.8305555555555,853.1694444444445
+143,AMD | amd ryzen 7 8700f,AMD Ryzen 7 8700F,AMD,2024.0,geekbench7_single_core,mean,2325.0,1508.8305555555555,816.1694444444445
+144,AMD | amd ryzen 7 8700g,AMD Ryzen 7 8700G,AMD,2024.0,geekbench7_single_core,mean,2323.0,1508.8305555555555,814.1694444444445
+149,Intel | intel core i5-14500t,Intel Core i5-14500T,Intel,2024.0,geekbench7_single_core,mean,2165.0,1508.8305555555555,656.1694444444445
+151,Intel | intel core i5-14500,Intel Core i5-14500,Intel,2024.0,geekbench7_single_core,mean,2116.0,1508.8305555555555,607.1694444444445
+153,Intel | intel core i3-14100f,Intel Core i3-14100F,Intel,2024.0,geekbench7_single_core,mean,2107.0,1508.8305555555555,598.1694444444445
+154,Intel | intel core i3-14100,Intel Core i3-14100,Intel,2024.0,geekbench7_single_core,mean,2090.0,1508.8305555555555,581.1694444444445
+155,Intel | intel core i5-14400f,Intel Core i5-14400F,Intel,2024.0,geekbench7_single_core,mean,2072.0,1508.8305555555555,563.1694444444445
+159,Intel | intel core i5-14400,Intel Core i5-14400,Intel,2024.0,geekbench7_single_core,mean,2018.0,1508.8305555555555,509.1694444444445
+167,AMD | amd ryzen 5 5600gt,AMD Ryzen 5 5600GT,AMD,2024.0,geekbench7_single_core,mean,1880.0,1508.8305555555555,371.1694444444445
+168,AMD | amd ryzen 7 5700x3d,AMD Ryzen 7 5700X3D,AMD,2024.0,geekbench7_single_core,mean,1837.0,1508.8305555555555,328.1694444444445
+266,AMD | amd ryzen 7 5700,AMD Ryzen 7 5700,AMD,2024.0,geekbench7_single_core,mean,1873.0,1508.8305555555555,364.1694444444445
+1,Apple | apple m6 12 core,Apple M6 12 Core,Apple,2026.0,geekbench7_single_core,rf,4005.0,2546.6642176870746,1458.3357823129254
+2,Apple | apple m5 ultra 36 core,Apple M5 Ultra 36 Core,Apple,2026.0,geekbench7_single_core,rf,3723.0,2536.4230612244896,1186.5769387755104
+3,Apple | apple m5 ultra 30 core,Apple M5 Ultra 30 Core,Apple,2026.0,geekbench7_single_core,rf,3705.0,2536.4230612244896,1168.5769387755104
+4,Apple | apple m5 max 18 core,Apple M5 Max 18 Core,Apple,2026.0,geekbench7_single_core,rf,3734.0,2535.4297278911567,1198.5702721088433
+5,Apple | apple m5 pro 18 core,Apple M5 Pro 18 Core,Apple,2026.0,geekbench7_single_core,rf,3663.0,2535.4297278911567,1127.5702721088433
+6,Apple | apple m5 pro 15 core,Apple M5 Pro 15 Core,Apple,2026.0,geekbench7_single_core,rf,3673.0,2535.4297278911567,1137.5702721088433
+8,Apple | apple m3 ultra 28 core,Apple M3 Ultra 28 Core,Apple,2025.0,geekbench7_single_core,rf,2923.0,2536.4230612244896,386.57693877551037
+9,Intel | intel core ultra 9 285k,Intel Core Ultra 9 285K,Intel,2024.0,geekbench7_single_core,rf,2866.0,2564.365884353741,301.63411564625903
+10,Intel | intel core ultra 7 270k plus,Intel Core Ultra 7 270K Plus,Intel,2026.0,geekbench7_single_core,rf,2928.0,2467.414183673469,460.58581632653113
+11,Apple | apple m3 ultra 32 core,Apple M3 Ultra 32 Core,Apple,2025.0,geekbench7_single_core,rf,2922.0,2536.4230612244896,385.57693877551037
+12,Intel | intel core ultra 7 265k,Intel Core Ultra 7 265K,Intel,2024.0,geekbench7_single_core,rf,2709.0,2418.8515646258493,290.1484353741507
+13,Intel | intel core ultra 7 265kf,Intel Core Ultra 7 265KF,Intel,2024.0,geekbench7_single_core,rf,2769.0,2418.8515646258493,350.1484353741507
+16,Intel | intel core i9-14900ks,Intel Core i9-14900KS,Intel,2024.0,geekbench7_single_core,rf,2791.0,2686.4394784580495,104.5605215419505
+20,Intel | intel core ultra 5 250k plus,Intel Core Ultra 5 250K Plus,Intel,2026.0,geekbench7_single_core,rf,2746.0,2392.3199319727887,353.6800680272113
+22,AMD | amd ryzen 9 9950x3d,AMD Ryzen 9 9950X3D,AMD,2025.0,geekbench7_single_core,rf,3076.0,2554.915476190476,521.084523809524
+23,AMD | amd ryzen 9 9950x,AMD Ryzen 9 9950X,AMD,2024.0,geekbench7_single_core,rf,3049.0,2559.083333333333,489.91666666666697
+27,AMD | amd ryzen 7 9850x3d,AMD Ryzen 7 9850X3D,AMD,2026.0,geekbench7_single_core,rf,3135.0,2467.2051700680267,667.7948299319733
+31,AMD | amd ryzen 9 9950x3d2,AMD Ryzen 9 9950X3D2,AMD,2026.0,geekbench7_single_core,rf,3166.0,2532.609965986395,633.3900340136051
+32,AMD | amd ryzen 9 9900x,AMD Ryzen 9 9900X,AMD,2024.0,geekbench7_single_core,rf,3014.0,2521.8942176870746,492.1057823129254
+35,AMD | amd ryzen 7 9700x,AMD Ryzen 7 9700X,AMD,2024.0,geekbench7_single_core,rf,3024.0,2398.451315192743,625.5486848072569
+37,Apple | apple m4 max 14 core,Apple M4 Max 14 Core,Apple,2025.0,geekbench7_single_core,rf,3493.0,2546.6642176870746,946.3357823129254
+38,AMD | amd ryzen 9 9900x3d,AMD Ryzen 9 9900X3D,AMD,2025.0,geekbench7_single_core,rf,3045.0,2442.9256802721084,602.0743197278916
+45,Apple | apple m4 max 16 core,Apple M4 Max 16 Core,Apple,2025.0,geekbench7_single_core,rf,3499.0,2535.4297278911567,963.5702721088433
+46,AMD | amd ryzen threadripper 9960x,AMD Ryzen Threadripper 9960X,AMD,2025.0,geekbench7_single_core,rf,2876.0,2459.768979591836,416.2310204081641
+50,AMD | amd ryzen 5 9600x,AMD Ryzen 5 9600X,AMD,2024.0,geekbench7_single_core,rf,2923.0,2369.5538775510195,553.4461224489805
+52,AMD | amd ryzen threadripper 9980x,AMD Ryzen Threadripper 9980X,AMD,2025.0,geekbench7_single_core,rf,2899.0,2480.1817006802717,418.81829931972834
+54,AMD | amd ryzen threadripper 9970x,AMD Ryzen Threadripper 9970X,AMD,2025.0,geekbench7_single_core,rf,2826.0,2461.9210204081633,364.07897959183674
+55,Apple | apple m4 pro 12 core,Apple M4 Pro 12 Core,Apple,2024.0,geekbench7_single_core,rf,3324.0,2546.6642176870746,777.3357823129254
+57,Apple | apple m4 pro 14 core,Apple M4 Pro 14 Core,Apple,2024.0,geekbench7_single_core,rf,3300.0,2546.6642176870746,753.3357823129254
+59,AMD | amd ryzen threadripper pro 9995wx,AMD Ryzen Threadripper PRO 9995WX,AMD,2025.0,geekbench7_single_core,rf,2520.0,2453.962993197279,66.03700680272095
+60,AMD | amd ryzen threadripper pro 9965wx,AMD Ryzen Threadripper PRO 9965WX,AMD,2025.0,geekbench7_single_core,rf,2835.0,2441.5861224489795,393.4138775510205
+61,AMD | amd ryzen threadripper pro 9955wx,AMD Ryzen Threadripper PRO 9955WX,AMD,2025.0,geekbench7_single_core,rf,2421.0,2444.6709183673465,23.67091836734653
+62,Intel | intel core i9-14900f,Intel Core i9-14900F,Intel,2024.0,geekbench7_single_core,rf,2571.0,2655.890022675737,84.89002267573687
+64,Apple | apple m4 10 core,Apple M4 10 Core,Apple,2024.0,geekbench7_single_core,rf,3278.0,2534.692261904762,743.3077380952382
+65,AMD | amd ryzen threadripper pro 9985wx,AMD Ryzen Threadripper PRO 9985WX,AMD,2025.0,geekbench7_single_core,rf,2772.0,2463.7680272108846,308.2319727891154
+66,Apple | apple m4 8 core,Apple M4 8 Core,Apple,2024.0,geekbench7_single_core,rf,3178.0,2535.667755102041,642.3322448979588
+72,AMD | amd ryzen threadripper pro 9975wx,AMD Ryzen Threadripper PRO 9975WX,AMD,2025.0,geekbench7_single_core,rf,2893.0,2442.934727891157,450.06527210884315
+73,AMD | amd ryzen 7 9800x3d,AMD Ryzen 7 9800X3D,AMD,2024.0,geekbench7_single_core,rf,2961.0,2388.397210884353,572.6027891156468
+79,AMD | amd ryzen 5 9600,AMD Ryzen 5 9600,AMD,2025.0,geekbench7_single_core,rf,2710.0,2361.0148299319717,348.9851700680283
+82,Intel | intel core i9-14900,Intel Core i9-14900,Intel,2024.0,geekbench7_single_core,rf,2488.0,2655.890022675737,167.89002267573687
+90,Intel | intel core i7-14700f,Intel Core i7-14700F,Intel,2024.0,geekbench7_single_core,rf,2475.0,2453.1691496598637,21.830850340136294
+93,Intel | intel core i7-14700,Intel Core i7-14700,Intel,2024.0,geekbench7_single_core,rf,2389.0,2453.1691496598637,64.1691496598637
+101,Intel | intel core i5-14600,Intel Core i5-14600,Intel,2024.0,geekbench7_single_core,rf,2415.0,2286.512482993197,128.48751700680305
+109,AMD | amd ryzen ai max+ 388,AMD Ryzen AI Max+ 388,AMD,2025.0,geekbench7_single_core,rf,2341.0,2300.4811451247156,40.51885487528443
+116,AMD | amd ryzen ai max 385,AMD Ryzen AI Max 385,AMD,2025.0,geekbench7_single_core,rf,2329.0,2300.4811451247156,28.518854875284433
+121,AMD | amd ryzen ai max 390,AMD Ryzen AI Max 390,AMD,2025.0,geekbench7_single_core,rf,2264.0,2347.8163492063486,83.8163492063486
+124,AMD | amd ryzen ai max+ 392,AMD Ryzen AI Max+ 392,AMD,2026.0,geekbench7_single_core,rf,2488.0,2347.8163492063486,140.1836507936514
+133,Apple | apple m6 10 core,Apple M6 10 Core,Apple,2026.0,geekbench7_single_core,rf,3910.0,2534.692261904762,1375.3077380952382
+142,Intel | intel core i5-14600t,Intel Core i5-14600T,Intel,2024.0,geekbench7_single_core,rf,2362.0,2270.8208163265303,91.17918367346965
+143,AMD | amd ryzen 7 8700f,AMD Ryzen 7 8700F,AMD,2024.0,geekbench7_single_core,rf,2325.0,2197.6092063492056,127.39079365079442
+144,AMD | amd ryzen 7 8700g,AMD Ryzen 7 8700G,AMD,2024.0,geekbench7_single_core,rf,2323.0,2267.8155442176867,55.18445578231331
+149,Intel | intel core i5-14500t,Intel Core i5-14500T,Intel,2024.0,geekbench7_single_core,rf,2165.0,2114.200646258503,50.799353741496816
+151,Intel | intel core i5-14500,Intel Core i5-14500,Intel,2024.0,geekbench7_single_core,rf,2116.0,2298.037823129251,182.03782312925114
+153,Intel | intel core i3-14100f,Intel Core i3-14100F,Intel,2024.0,geekbench7_single_core,rf,2107.0,2076.7809863945577,30.219013605442342
+154,Intel | intel core i3-14100,Intel Core i3-14100,Intel,2024.0,geekbench7_single_core,rf,2090.0,2076.7809863945577,13.219013605442342
+155,Intel | intel core i5-14400f,Intel Core i5-14400F,Intel,2024.0,geekbench7_single_core,rf,2072.0,2055.5005442176875,16.499455782312452
+159,Intel | intel core i5-14400,Intel Core i5-14400,Intel,2024.0,geekbench7_single_core,rf,2018.0,2055.5005442176875,37.50054421768755
+167,AMD | amd ryzen 5 5600gt,AMD Ryzen 5 5600GT,AMD,2024.0,geekbench7_single_core,rf,1880.0,1848.954506802721,31.04549319727903
+168,AMD | amd ryzen 7 5700x3d,AMD Ryzen 7 5700X3D,AMD,2024.0,geekbench7_single_core,rf,1837.0,1909.7487074829928,72.74870748299281
+266,AMD | amd ryzen 7 5700,AMD Ryzen 7 5700,AMD,2024.0,geekbench7_single_core,rf,1873.0,1933.1676530612247,60.167653061224655
+1,Apple | apple m6 12 core,Apple M6 12 Core,Apple,2026.0,geekbench7_multi_core,mean,21859.0,8170.465181058496,13688.534818941505
+2,Apple | apple m5 ultra 36 core,Apple M5 Ultra 36 Core,Apple,2026.0,geekbench7_multi_core,mean,51772.0,8170.465181058496,43601.5348189415
+3,Apple | apple m5 ultra 30 core,Apple M5 Ultra 30 Core,Apple,2026.0,geekbench7_multi_core,mean,47043.0,8170.465181058496,38872.5348189415
+4,Apple | apple m5 max 18 core,Apple M5 Max 18 Core,Apple,2026.0,geekbench7_multi_core,mean,34978.0,8170.465181058496,26807.534818941505
+5,Apple | apple m5 pro 18 core,Apple M5 Pro 18 Core,Apple,2026.0,geekbench7_multi_core,mean,33440.0,8170.465181058496,25269.534818941505
+6,Apple | apple m5 pro 15 core,Apple M5 Pro 15 Core,Apple,2026.0,geekbench7_multi_core,mean,29604.0,8170.465181058496,21433.534818941505
+8,Apple | apple m3 ultra 28 core,Apple M3 Ultra 28 Core,Apple,2025.0,geekbench7_multi_core,mean,35338.0,8170.465181058496,27167.534818941505
+9,Intel | intel core ultra 9 285k,Intel Core Ultra 9 285K,Intel,2024.0,geekbench7_multi_core,mean,26805.0,8170.465181058496,18634.534818941505
+10,Intel | intel core ultra 7 270k plus,Intel Core Ultra 7 270K Plus,Intel,2026.0,geekbench7_multi_core,mean,27246.0,8170.465181058496,19075.534818941505
+11,Apple | apple m3 ultra 32 core,Apple M3 Ultra 32 Core,Apple,2025.0,geekbench7_multi_core,mean,39175.0,8170.465181058496,31004.534818941505
+12,Intel | intel core ultra 7 265k,Intel Core Ultra 7 265K,Intel,2024.0,geekbench7_multi_core,mean,23095.0,8170.465181058496,14924.534818941505
+13,Intel | intel core ultra 7 265kf,Intel Core Ultra 7 265KF,Intel,2024.0,geekbench7_multi_core,mean,23034.0,8170.465181058496,14863.534818941505
+16,Intel | intel core i9-14900ks,Intel Core i9-14900KS,Intel,2024.0,geekbench7_multi_core,mean,25393.0,8170.465181058496,17222.534818941505
+20,Intel | intel core ultra 5 250k plus,Intel Core Ultra 5 250K Plus,Intel,2026.0,geekbench7_multi_core,mean,21376.0,8170.465181058496,13205.534818941505
+22,AMD | amd ryzen 9 9950x3d,AMD Ryzen 9 9950X3D,AMD,2025.0,geekbench7_multi_core,mean,26941.0,8170.465181058496,18770.534818941505
+23,AMD | amd ryzen 9 9950x,AMD Ryzen 9 9950X,AMD,2024.0,geekbench7_multi_core,mean,25815.0,8170.465181058496,17644.534818941505
+27,AMD | amd ryzen 7 9850x3d,AMD Ryzen 7 9850X3D,AMD,2026.0,geekbench7_multi_core,mean,19535.0,8170.465181058496,11364.534818941505
+31,AMD | amd ryzen 9 9950x3d2,AMD Ryzen 9 9950X3D2,AMD,2026.0,geekbench7_multi_core,mean,28148.0,8170.465181058496,19977.534818941505
+32,AMD | amd ryzen 9 9900x,AMD Ryzen 9 9900X,AMD,2024.0,geekbench7_multi_core,mean,22276.0,8170.465181058496,14105.534818941505
+35,AMD | amd ryzen 7 9700x,AMD Ryzen 7 9700X,AMD,2024.0,geekbench7_multi_core,mean,17907.0,8170.465181058496,9736.534818941505
+37,Apple | apple m4 max 14 core,Apple M4 Max 14 Core,Apple,2025.0,geekbench7_multi_core,mean,25816.0,8170.465181058496,17645.534818941505
+38,AMD | amd ryzen 9 9900x3d,AMD Ryzen 9 9900X3D,AMD,2025.0,geekbench7_multi_core,mean,22915.0,8170.465181058496,14744.534818941505
+45,Apple | apple m4 max 16 core,Apple M4 Max 16 Core,Apple,2025.0,geekbench7_multi_core,mean,29106.0,8170.465181058496,20935.534818941505
+46,AMD | amd ryzen threadripper 9960x,AMD Ryzen Threadripper 9960X,AMD,2025.0,geekbench7_multi_core,mean,31770.0,8170.465181058496,23599.534818941505
+50,AMD | amd ryzen 5 9600x,AMD Ryzen 5 9600X,AMD,2024.0,geekbench7_multi_core,mean,14526.0,8170.465181058496,6355.534818941504
+52,AMD | amd ryzen threadripper 9980x,AMD Ryzen Threadripper 9980X,AMD,2025.0,geekbench7_multi_core,mean,40052.0,8170.465181058496,31881.534818941505
+54,AMD | amd ryzen threadripper 9970x,AMD Ryzen Threadripper 9970X,AMD,2025.0,geekbench7_multi_core,mean,36088.0,8170.465181058496,27917.534818941505
+55,Apple | apple m4 pro 12 core,Apple M4 Pro 12 Core,Apple,2024.0,geekbench7_multi_core,mean,21959.0,8170.465181058496,13788.534818941505
+57,Apple | apple m4 pro 14 core,Apple M4 Pro 14 Core,Apple,2024.0,geekbench7_multi_core,mean,24837.0,8170.465181058496,16666.534818941505
+59,AMD | amd ryzen threadripper pro 9995wx,AMD Ryzen Threadripper PRO 9995WX,AMD,2025.0,geekbench7_multi_core,mean,35496.0,8170.465181058496,27325.534818941505
+60,AMD | amd ryzen threadripper pro 9965wx,AMD Ryzen Threadripper PRO 9965WX,AMD,2025.0,geekbench7_multi_core,mean,32493.0,8170.465181058496,24322.534818941505
+61,AMD | amd ryzen threadripper pro 9955wx,AMD Ryzen Threadripper PRO 9955WX,AMD,2025.0,geekbench7_multi_core,mean,21227.0,8170.465181058496,13056.534818941505
+62,Intel | intel core i9-14900f,Intel Core i9-14900F,Intel,2024.0,geekbench7_multi_core,mean,19685.0,8170.465181058496,11514.534818941505
+64,Apple | apple m4 10 core,Apple M4 10 Core,Apple,2024.0,geekbench7_multi_core,mean,15286.0,8170.465181058496,7115.534818941504
+66,Apple | apple m4 8 core,Apple M4 8 Core,Apple,2024.0,geekbench7_multi_core,mean,13398.0,8170.465181058496,5227.534818941504
+72,AMD | amd ryzen threadripper pro 9975wx,AMD Ryzen Threadripper PRO 9975WX,AMD,2025.0,geekbench7_multi_core,mean,37851.0,8170.465181058496,29680.534818941505
+73,AMD | amd ryzen 7 9800x3d,AMD Ryzen 7 9800X3D,AMD,2024.0,geekbench7_multi_core,mean,18702.0,8170.465181058496,10531.534818941505
+79,AMD | amd ryzen 5 9600,AMD Ryzen 5 9600,AMD,2025.0,geekbench7_multi_core,mean,13649.0,8170.465181058496,5478.534818941504
+82,Intel | intel core i9-14900,Intel Core i9-14900,Intel,2024.0,geekbench7_multi_core,mean,18495.0,8170.465181058496,10324.534818941505
+90,Intel | intel core i7-14700f,Intel Core i7-14700F,Intel,2024.0,geekbench7_multi_core,mean,20209.0,8170.465181058496,12038.534818941505
+93,Intel | intel core i7-14700,Intel Core i7-14700,Intel,2024.0,geekbench7_multi_core,mean,17546.0,8170.465181058496,9375.534818941505
+101,Intel | intel core i5-14600,Intel Core i5-14600,Intel,2024.0,geekbench7_multi_core,mean,13942.0,8170.465181058496,5771.534818941504
+109,AMD | amd ryzen ai max+ 388,AMD Ryzen AI Max+ 388,AMD,2025.0,geekbench7_multi_core,mean,14334.0,8170.465181058496,6163.534818941504
+116,AMD | amd ryzen ai max 385,AMD Ryzen AI Max 385,AMD,2025.0,geekbench7_multi_core,mean,13896.0,8170.465181058496,5725.534818941504
+121,AMD | amd ryzen ai max 390,AMD Ryzen AI Max 390,AMD,2025.0,geekbench7_multi_core,mean,17138.0,8170.465181058496,8967.534818941505
+124,AMD | amd ryzen ai max+ 392,AMD Ryzen AI Max+ 392,AMD,2026.0,geekbench7_multi_core,mean,20033.0,8170.465181058496,11862.534818941505
+133,Apple | apple m6 10 core,Apple M6 10 Core,Apple,2026.0,geekbench7_multi_core,mean,18452.0,8170.465181058496,10281.534818941505
+142,Intel | intel core i5-14600t,Intel Core i5-14600T,Intel,2024.0,geekbench7_multi_core,mean,9317.0,8170.465181058496,1146.5348189415045
+143,AMD | amd ryzen 7 8700f,AMD Ryzen 7 8700F,AMD,2024.0,geekbench7_multi_core,mean,13575.0,8170.465181058496,5404.534818941504
+144,AMD | amd ryzen 7 8700g,AMD Ryzen 7 8700G,AMD,2024.0,geekbench7_multi_core,mean,14504.0,8170.465181058496,6333.534818941504
+149,Intel | intel core i5-14500t,Intel Core i5-14500T,Intel,2024.0,geekbench7_multi_core,mean,10217.0,8170.465181058496,2046.5348189415045
+151,Intel | intel core i5-14500,Intel Core i5-14500,Intel,2024.0,geekbench7_multi_core,mean,13598.0,8170.465181058496,5427.534818941504
+153,Intel | intel core i3-14100f,Intel Core i3-14100F,Intel,2024.0,geekbench7_multi_core,mean,7886.0,8170.465181058496,284.46518105849555
+154,Intel | intel core i3-14100,Intel Core i3-14100,Intel,2024.0,geekbench7_multi_core,mean,7195.0,8170.465181058496,975.4651810584955
+155,Intel | intel core i5-14400f,Intel Core i5-14400F,Intel,2024.0,geekbench7_multi_core,mean,11421.0,8170.465181058496,3250.5348189415045
+159,Intel | intel core i5-14400,Intel Core i5-14400,Intel,2024.0,geekbench7_multi_core,mean,10833.0,8170.465181058496,2662.5348189415045
+167,AMD | amd ryzen 5 5600gt,AMD Ryzen 5 5600GT,AMD,2024.0,geekbench7_multi_core,mean,8219.0,8170.465181058496,48.534818941504454
+168,AMD | amd ryzen 7 5700x3d,AMD Ryzen 7 5700X3D,AMD,2024.0,geekbench7_multi_core,mean,10969.0,8170.465181058496,2798.5348189415045
+266,AMD | amd ryzen 7 5700,AMD Ryzen 7 5700,AMD,2024.0,geekbench7_multi_core,mean,9662.0,8170.465181058496,1491.5348189415045
+1,Apple | apple m6 12 core,Apple M6 12 Core,Apple,2026.0,geekbench7_multi_core,rf,21859.0,16885.60261904762,4973.397380952381
+2,Apple | apple m5 ultra 36 core,Apple M5 Ultra 36 Core,Apple,2026.0,geekbench7_multi_core,rf,51772.0,22390.54292517007,29381.45707482993
+3,Apple | apple m5 ultra 30 core,Apple M5 Ultra 30 Core,Apple,2026.0,geekbench7_multi_core,rf,47043.0,22390.54292517007,24652.45707482993
+4,Apple | apple m5 max 18 core,Apple M5 Max 18 Core,Apple,2026.0,geekbench7_multi_core,rf,34978.0,18608.128163265308,16369.871836734692
+5,Apple | apple m5 pro 18 core,Apple M5 Pro 18 Core,Apple,2026.0,geekbench7_multi_core,rf,33440.0,18608.128163265308,14831.871836734692
+6,Apple | apple m5 pro 15 core,Apple M5 Pro 15 Core,Apple,2026.0,geekbench7_multi_core,rf,29604.0,17498.454523809523,12105.545476190477
+8,Apple | apple m3 ultra 28 core,Apple M3 Ultra 28 Core,Apple,2025.0,geekbench7_multi_core,rf,35338.0,22486.094829931975,12851.905170068025
+9,Intel | intel core ultra 9 285k,Intel Core Ultra 9 285K,Intel,2024.0,geekbench7_multi_core,rf,26805.0,23698.617474747472,3106.3825252525276
+10,Intel | intel core ultra 7 270k plus,Intel Core Ultra 7 270K Plus,Intel,2026.0,geekbench7_multi_core,rf,27246.0,23284.860873015867,3961.1391269841333
+11,Apple | apple m3 ultra 32 core,Apple M3 Ultra 32 Core,Apple,2025.0,geekbench7_multi_core,rf,39175.0,22390.54292517007,16784.45707482993
+12,Intel | intel core ultra 7 265k,Intel Core Ultra 7 265K,Intel,2024.0,geekbench7_multi_core,rf,23095.0,22368.92490929705,726.0750907029505
+13,Intel | intel core ultra 7 265kf,Intel Core Ultra 7 265KF,Intel,2024.0,geekbench7_multi_core,rf,23034.0,22368.92490929705,665.0750907029505
+16,Intel | intel core i9-14900ks,Intel Core i9-14900KS,Intel,2024.0,geekbench7_multi_core,rf,25393.0,23470.399013605438,1922.600986394562
+20,Intel | intel core ultra 5 250k plus,Intel Core Ultra 5 250K Plus,Intel,2026.0,geekbench7_multi_core,rf,21376.0,19184.856592970522,2191.143407029478
+22,AMD | amd ryzen 9 9950x3d,AMD Ryzen 9 9950X3D,AMD,2025.0,geekbench7_multi_core,rf,26941.0,21245.600377241804,5695.399622758196
+23,AMD | amd ryzen 9 9950x,AMD Ryzen 9 9950X,AMD,2024.0,geekbench7_multi_core,rf,25815.0,21207.000377241806,4607.999622758194
+27,AMD | amd ryzen 7 9850x3d,AMD Ryzen 7 9850X3D,AMD,2026.0,geekbench7_multi_core,rf,19535.0,13418.769676870754,6116.230323129246
+31,AMD | amd ryzen 9 9950x3d2,AMD Ryzen 9 9950X3D2,AMD,2026.0,geekbench7_multi_core,rf,28148.0,20288.251193568336,7859.748806431664
+32,AMD | amd ryzen 9 9900x,AMD Ryzen 9 9900X,AMD,2024.0,geekbench7_multi_core,rf,22276.0,18523.072857142855,3752.9271428571446
+35,AMD | amd ryzen 7 9700x,AMD Ryzen 7 9700X,AMD,2024.0,geekbench7_multi_core,rf,17907.0,13164.636547619048,4742.363452380952
+37,Apple | apple m4 max 14 core,Apple M4 Max 14 Core,Apple,2025.0,geekbench7_multi_core,rf,25816.0,17498.454523809523,8317.545476190477
+38,AMD | amd ryzen 9 9900x3d,AMD Ryzen 9 9900X3D,AMD,2025.0,geekbench7_multi_core,rf,22915.0,18171.021904761903,4743.978095238097
+45,Apple | apple m4 max 16 core,Apple M4 Max 16 Core,Apple,2025.0,geekbench7_multi_core,rf,29106.0,18608.4043537415,10497.595646258502
+46,AMD | amd ryzen threadripper 9960x,AMD Ryzen Threadripper 9960X,AMD,2025.0,geekbench7_multi_core,rf,31770.0,27097.352619047608,4672.647380952392
+50,AMD | amd ryzen 5 9600x,AMD Ryzen 5 9600X,AMD,2024.0,geekbench7_multi_core,rf,14526.0,12478.936887755102,2047.0631122448976
+52,AMD | amd ryzen threadripper 9980x,AMD Ryzen Threadripper 9980X,AMD,2025.0,geekbench7_multi_core,rf,40052.0,31090.4062585034,8961.5937414966
+54,AMD | amd ryzen threadripper 9970x,AMD Ryzen Threadripper 9970X,AMD,2025.0,geekbench7_multi_core,rf,36088.0,28294.21598639455,7793.784013605451
+55,Apple | apple m4 pro 12 core,Apple M4 Pro 12 Core,Apple,2024.0,geekbench7_multi_core,rf,21959.0,16885.60261904762,5073.397380952381
+57,Apple | apple m4 pro 14 core,Apple M4 Pro 14 Core,Apple,2024.0,geekbench7_multi_core,rf,24837.0,17498.454523809523,7338.545476190477
+59,AMD | amd ryzen threadripper pro 9995wx,AMD Ryzen Threadripper PRO 9995WX,AMD,2025.0,geekbench7_multi_core,rf,35496.0,31085.983401360543,4410.016598639457
+60,AMD | amd ryzen threadripper pro 9965wx,AMD Ryzen Threadripper PRO 9965WX,AMD,2025.0,geekbench7_multi_core,rf,32493.0,27133.157380952372,5359.8426190476275
+61,AMD | amd ryzen threadripper pro 9955wx,AMD Ryzen Threadripper PRO 9955WX,AMD,2025.0,geekbench7_multi_core,rf,21227.0,23974.437131519262,2747.437131519262
+62,Intel | intel core i9-14900f,Intel Core i9-14900F,Intel,2024.0,geekbench7_multi_core,rf,19685.0,22580.87982993197,2895.8798299319715
+64,Apple | apple m4 10 core,Apple M4 10 Core,Apple,2024.0,geekbench7_multi_core,rf,15286.0,12798.366564625849,2487.6334353741513
+66,Apple | apple m4 8 core,Apple M4 8 Core,Apple,2024.0,geekbench7_multi_core,rf,13398.0,11775.106802721084,1622.893197278916
+72,AMD | amd ryzen threadripper pro 9975wx,AMD Ryzen Threadripper PRO 9975WX,AMD,2025.0,geekbench7_multi_core,rf,37851.0,28330.02074829931,9520.97925170069
+73,AMD | amd ryzen 7 9800x3d,AMD Ryzen 7 9800X3D,AMD,2024.0,geekbench7_multi_core,rf,18702.0,13315.011689857765,5386.988310142235
+79,AMD | amd ryzen 5 9600,AMD Ryzen 5 9600,AMD,2025.0,geekbench7_multi_core,rf,13649.0,12414.197602040816,1234.8023979591835
+82,Intel | intel core i9-14900,Intel Core i9-14900,Intel,2024.0,geekbench7_multi_core,rf,18495.0,22580.87982993197,4085.8798299319715
+90,Intel | intel core i7-14700f,Intel Core i7-14700F,Intel,2024.0,geekbench7_multi_core,rf,20209.0,20504.905612244896,295.9056122448965
+93,Intel | intel core i7-14700,Intel Core i7-14700,Intel,2024.0,geekbench7_multi_core,rf,17546.0,20504.905612244896,2958.9056122448965
+101,Intel | intel core i5-14600,Intel Core i5-14600,Intel,2024.0,geekbench7_multi_core,rf,13942.0,14924.103282312928,982.1032823129281
+109,AMD | amd ryzen ai max+ 388,AMD Ryzen AI Max+ 388,AMD,2025.0,geekbench7_multi_core,rf,14334.0,11478.036479591834,2855.963520408166
+116,AMD | amd ryzen ai max 385,AMD Ryzen AI Max 385,AMD,2025.0,geekbench7_multi_core,rf,13896.0,11478.036479591834,2417.963520408166
+121,AMD | amd ryzen ai max 390,AMD Ryzen AI Max 390,AMD,2025.0,geekbench7_multi_core,rf,17138.0,15558.754965986394,1579.2450340136056
+124,AMD | amd ryzen ai max+ 392,AMD Ryzen AI Max+ 392,AMD,2026.0,geekbench7_multi_core,rf,20033.0,15558.754965986394,4474.245034013606
+133,Apple | apple m6 10 core,Apple M6 10 Core,Apple,2026.0,geekbench7_multi_core,rf,18452.0,12798.366564625849,5653.633435374151
+142,Intel | intel core i5-14600t,Intel Core i5-14600T,Intel,2024.0,geekbench7_multi_core,rf,9317.0,13676.046536281183,4359.046536281183
+143,AMD | amd ryzen 7 8700f,AMD Ryzen 7 8700F,AMD,2024.0,geekbench7_multi_core,rf,13575.0,12054.335561224489,1520.6644387755114
+144,AMD | amd ryzen 7 8700g,AMD Ryzen 7 8700G,AMD,2024.0,geekbench7_multi_core,rf,14504.0,12590.901275510205,1913.0987244897951
+149,Intel | intel core i5-14500t,Intel Core i5-14500T,Intel,2024.0,geekbench7_multi_core,rf,10217.0,12754.923282312926,2537.923282312926
+151,Intel | intel core i5-14500,Intel Core i5-14500,Intel,2024.0,geekbench7_multi_core,rf,13598.0,13677.041105442182,79.04110544218202
+153,Intel | intel core i3-14100f,Intel Core i3-14100F,Intel,2024.0,geekbench7_multi_core,rf,7886.0,7574.649081632651,311.35091836734864
+154,Intel | intel core i3-14100,Intel Core i3-14100,Intel,2024.0,geekbench7_multi_core,rf,7195.0,7574.649081632651,379.64908163265136
+155,Intel | intel core i5-14400f,Intel Core i5-14400F,Intel,2024.0,geekbench7_multi_core,rf,11421.0,10726.039455782311,694.960544217689
+159,Intel | intel core i5-14400,Intel Core i5-14400,Intel,2024.0,geekbench7_multi_core,rf,10833.0,10726.039455782311,106.96054421768895
+167,AMD | amd ryzen 5 5600gt,AMD Ryzen 5 5600GT,AMD,2024.0,geekbench7_multi_core,rf,8219.0,8839.391394557822,620.3913945578224
+168,AMD | amd ryzen 7 5700x3d,AMD Ryzen 7 5700X3D,AMD,2024.0,geekbench7_multi_core,rf,10969.0,8341.291972789117,2627.7080272108833
+266,AMD | amd ryzen 7 5700,AMD Ryzen 7 5700,AMD,2024.0,geekbench7_multi_core,rf,9662.0,10130.73493197279,468.7349319727891

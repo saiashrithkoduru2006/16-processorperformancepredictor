@@ -1,0 +1,7 @@
+chip,launch_year,geekbench7_single_core,source_status,data_type,gain_vs_previous_chip_pct
+M1,2020,2191,compiled project benchmark; score not individually verified here,observed_compiled,
+M2,2022,2402,compiled project benchmark; score not individually verified here,observed_compiled,9.630305796439975
+M3,2023,2752,compiled project benchmark; score not individually verified here,observed_compiled,14.571190674437972
+M4,2024,3278,compiled project benchmark; score not individually verified here,observed_compiled,19.113372093023262
+M5,2025,3580,compiled project benchmark; score not individually verified here,observed_compiled,9.21293471629041
+M6,2026,4005,compiled project benchmark; score not individually verified here,observed_compiled,11.871508379888262

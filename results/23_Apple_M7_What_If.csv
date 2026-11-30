@@ -1,0 +1,2 @@
+chip,launch_year,geekbench7_single_core,data_type,gain_vs_previous_chip_pct,illustrative_low,illustrative_high,method,source_status
+M7 (hypothetical),2027,4480.453910614525,conditional_scenario_not_observed,11.871508379888262,4373.978035387431,4770.490552325582,M6 score × (1 + median last three generational gains),not announced; not a leaked CPU benchmark or calibrated forecast

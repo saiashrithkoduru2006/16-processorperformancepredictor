@@ -1,0 +1,7 @@
+cpu_name,named_cores,cores,manufacturer,release_year
+Apple M1 Ultra 20 Core,20,16.0,Apple,2022.0
+Apple M1 8 Core 3200 MHz,8,4.0,Apple,2021.0
+Apple M1 Max 10 Core 3200 MHz,10,8.0,Apple,2021.0
+Apple M1 Pro 10 Core 3200 MHz,10,8.0,Apple,2021.0
+Apple M1 Pro 8 Core 3200 MHz,8,6.0,Apple,2021.0
+Apple M2 8 Core 3500 MHz,8,4.0,Apple,2022.0

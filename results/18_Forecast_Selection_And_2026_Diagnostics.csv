@@ -1,0 +1,5 @@
+manufacturer,target,decision_rule,chosen_method,persistence_median_APE_pct,theil_sen_median_APE_pct,forecast_2026,partial_year_2026_n,partial_year_2026_p75,note
+Intel,passmark_single_thread,choose best median 1y rolling-origin APE,persistence,4.94762614404433,7.43335816818277,4418.0,0,,"2026 partial-year diagnostic only, not full prospective validation"
+Intel,passmark_multi_core,choose best median 1y rolling-origin APE,persistence,6.1549425360283605,13.589825710343707,36513.0,0,,"2026 partial-year diagnostic only, not full prospective validation"
+AMD,passmark_single_thread,choose best median 1y rolling-origin APE,persistence,5.972390101580965,8.34739267749301,4607.0,14,4633.25,"2026 partial-year diagnostic only, not full prospective validation"
+AMD,passmark_multi_core,choose best median 1y rolling-origin APE,theil_sen,33.11405597360889,22.200064736136916,41107.64074068353,14,50665.5,"2026 partial-year diagnostic only, not full prospective validation"

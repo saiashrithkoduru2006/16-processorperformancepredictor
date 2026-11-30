@@ -1,0 +1,67 @@
+{
+  "dataset_rows": 1340,
+  "original_score_values": 4380,
+  "targets": [
+    "passmark_single_thread",
+    "passmark_multi_core",
+    "geekbench7_single_core",
+    "geekbench7_multi_core"
+  ],
+  "feature_sets": {
+    "F0_year_manufacturer": [
+      "release_year",
+      "manufacturer"
+    ],
+    "F1_common_hardware": [
+      "release_year",
+      "cores",
+      "threads",
+      "base_clock_ghz",
+      "max_boost_ghz",
+      "manufacturer",
+      "isa_family"
+    ],
+    "F2_plus_cache_and_core_type": [
+      "release_year",
+      "cores",
+      "threads",
+      "base_clock_ghz",
+      "max_boost_ghz",
+      "l1_cache_mb",
+      "l2_cache_mb",
+      "l3_cache_mb",
+      "performance_cores",
+      "efficiency_cores",
+      "manufacturer",
+      "isa_family"
+    ],
+    "F3_full_documented_specs": [
+      "release_year",
+      "cores",
+      "threads",
+      "base_clock_ghz",
+      "max_boost_ghz",
+      "l1_cache_mb",
+      "l2_cache_mb",
+      "l3_cache_mb",
+      "performance_cores",
+      "efficiency_cores",
+      "tdp_w",
+      "manufacturer",
+      "isa_family",
+      "cpu_family",
+      "architecture",
+      "socket",
+      "process_technology"
+    ]
+  },
+  "random_seed": 42,
+  "group_k_fold": 3,
+  "n_bootstrap_resamples": 2000,
+  "source_verified_numeric_scores_in_previous_audit": 5,
+  "independent_online_verification_complete": false,
+  "model_performance_status": "PROVISIONAL: many benchmark values from general listings or unverified import",
+  "phase4_test_reuse_disclosure": "Phase 4 held-out test sets were already inspected in Phase 4; bootstrap and permutation diagnostics are post hoc, not new untouched tests.",
+  "data_hash_sha256": "365a876ab6dd84bb4116248fd688158493f1728858bfd3b7c3afecf1e8d1ccb0",
+  "methods": "paired bootstrap on Phase4 predictions; GroupKFold RF feature ablation; chronological <=2023 vs 2024-26; manufacturer holdout; permutation importance"
+}

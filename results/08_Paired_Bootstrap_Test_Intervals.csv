@@ -1,0 +1,5 @@
+target,phase4_selected_model,n_paired_test_CPUs,MAE_baseline,MAE_model,positive_MAE_improvement,CI95_lower,CI95_upper,bootstrap_probability_improvement_nonpositive,bootstrap_resamples,note
+passmark_single_thread,Random Forest,266,934.628699106256,101.21658860107769,833.4121105051786,756.7823275048019,917.3367389760945,0.0,2000,Exploratory bootstrap conditional on prior Phase4 held-out split. Benchmark scores not fully verified.
+passmark_multi_core,Random Forest,267,13786.94860955056,1421.049737946387,12365.898871604175,10654.150117506168,14346.561257521998,0.0,2000,Exploratory bootstrap conditional on prior Phase4 held-out split. Benchmark scores not fully verified.
+geekbench7_single_core,Random Forest,87,600.5677984762409,118.9246399545537,481.6431585216871,391.4203022111796,566.1303436511439,0.0,2000,Exploratory bootstrap conditional on prior Phase4 held-out split. Benchmark scores not fully verified.
+geekbench7_multi_core,Random Forest,87,6445.194070918211,1090.0789945732895,5355.1150763449195,4436.499048558371,6346.742898292257,0.0,2000,Exploratory bootstrap conditional on prior Phase4 held-out split. Benchmark scores not fully verified.

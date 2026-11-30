@@ -1,0 +1,41 @@
+benchmark_row,cpu_identity,cpu_name,manufacturer,release_year_safe_for_chronological_test,target,model,actual,predicted,abs_error
+15,Intel | intel core ultra 9 290k plus,Intel Core Ultra 9 290K Plus,Intel,2026.0,passmark_multi_core,rf,60860.0,5544.20481292517,55315.79518707483
+59,AMD | amd ryzen threadripper pro 9995wx,AMD Ryzen Threadripper PRO 9995WX,AMD,2025.0,passmark_multi_core,rf,171059.0,120898.94639455785,50160.05360544217
+2,Apple | apple m5 ultra 36 core,Apple M5 Ultra 36 Core,Apple,2026.0,passmark_multi_core,rf,86618.0,40060.94188466296,46557.05811533704
+3,Apple | apple m5 ultra 30 core,Apple M5 Ultra 30 Core,Apple,2026.0,passmark_multi_core,rf,75299.0,39973.6790275201,35325.3209724799
+92,Intel | intel core i7-14790f,Intel Core i7-14790F,Intel,2025.0,passmark_multi_core,rf,40618.0,5544.20481292517,35073.79518707483
+11,Apple | apple m3 ultra 32 core,Apple M3 Ultra 32 Core,Apple,2025.0,passmark_multi_core,rf,72850.0,40060.94188466296,32789.058115337044
+2,Apple | apple m5 ultra 36 core,Apple M5 Ultra 36 Core,Apple,2026.0,geekbench7_multi_core,rf,51772.0,22390.54292517007,29381.45707482993
+8,Apple | apple m3 ultra 28 core,Apple M3 Ultra 28 Core,Apple,2025.0,passmark_multi_core,rf,68615.0,39979.78759894867,28635.21240105133
+65,AMD | amd ryzen threadripper pro 9985wx,AMD Ryzen Threadripper PRO 9985WX,AMD,2025.0,passmark_multi_core,rf,150121.0,121800.38782312926,28320.612176870734
+56,Intel | intel core ultra 5 230f,Intel Core Ultra 5 230F,Intel,2025.0,passmark_multi_core,rf,32145.0,5544.20481292517,26600.79518707483
+3,Apple | apple m5 ultra 30 core,Apple M5 Ultra 30 Core,Apple,2026.0,geekbench7_multi_core,rf,47043.0,22390.54292517007,24652.45707482993
+52,AMD | amd ryzen threadripper 9980x,AMD Ryzen Threadripper 9980X,AMD,2025.0,passmark_multi_core,rf,143623.0,121200.72659863943,22422.27340136057
+11,Apple | apple m3 ultra 32 core,Apple M3 Ultra 32 Core,Apple,2025.0,geekbench7_multi_core,rf,39175.0,22390.54292517007,16784.45707482993
+4,Apple | apple m5 max 18 core,Apple M5 Max 18 Core,Apple,2026.0,geekbench7_multi_core,rf,34978.0,18608.128163265308,16369.871836734692
+5,Apple | apple m5 pro 18 core,Apple M5 Pro 18 Core,Apple,2026.0,geekbench7_multi_core,rf,33440.0,18608.128163265308,14831.871836734692
+8,Apple | apple m3 ultra 28 core,Apple M3 Ultra 28 Core,Apple,2025.0,geekbench7_multi_core,rf,35338.0,22486.09482993197,12851.905170068025
+6,Apple | apple m5 pro 15 core,Apple M5 Pro 15 Core,Apple,2026.0,geekbench7_multi_core,rf,29604.0,17498.454523809523,12105.545476190477
+45,Apple | apple m4 max 16 core,Apple M4 Max 16 Core,Apple,2025.0,geekbench7_multi_core,rf,29106.0,18608.4043537415,10497.595646258502
+72,AMD | amd ryzen threadripper pro 9975wx,AMD Ryzen Threadripper PRO 9975WX,AMD,2025.0,geekbench7_multi_core,rf,37851.0,28330.02074829931,9520.97925170069
+52,AMD | amd ryzen threadripper 9980x,AMD Ryzen Threadripper 9980X,AMD,2025.0,geekbench7_multi_core,rf,40052.0,31090.4062585034,8961.5937414966
+15,Intel | intel core ultra 9 290k plus,Intel Core Ultra 9 290K Plus,Intel,2026.0,passmark_single_thread,rf,4823.0,2191.645034013606,2631.354965986394
+48,Intel | intel core ultra 3 205,Intel Core Ultra 3 205,Intel,2026.0,passmark_single_thread,rf,4572.0,2191.645034013606,2380.354965986394
+56,Intel | intel core ultra 5 230f,Intel Core Ultra 5 230F,Intel,2025.0,passmark_single_thread,rf,4552.0,2191.645034013606,2360.354965986394
+1,Apple | apple m6 12 core,Apple M6 12 Core,Apple,2026.0,passmark_single_thread,rf,6413.0,4205.77586734694,2207.22413265306
+2,Apple | apple m5 ultra 36 core,Apple M5 Ultra 36 Core,Apple,2026.0,passmark_single_thread,rf,6336.0,4208.044914965987,2127.955085034013
+3,Apple | apple m5 ultra 30 core,Apple M5 Ultra 30 Core,Apple,2026.0,passmark_single_thread,rf,6286.0,4208.044914965987,2077.955085034013
+92,Intel | intel core i7-14790f,Intel Core i7-14790F,Intel,2025.0,passmark_single_thread,rf,4236.0,2191.645034013606,2044.3549659863936
+4,Apple | apple m5 max 18 core,Apple M5 Max 18 Core,Apple,2026.0,passmark_single_thread,rf,5965.0,4205.77586734694,1759.2241326530602
+5,Apple | apple m5 pro 18 core,Apple M5 Pro 18 Core,Apple,2026.0,passmark_single_thread,rf,5943.0,4205.77586734694,1737.2241326530602
+6,Apple | apple m5 pro 15 core,Apple M5 Pro 15 Core,Apple,2026.0,passmark_single_thread,rf,5907.0,4205.77586734694,1701.2241326530602
+1,Apple | apple m6 12 core,Apple M6 12 Core,Apple,2026.0,geekbench7_single_core,rf,4005.0,2546.6642176870746,1458.3357823129254
+133,Apple | apple m6 10 core,Apple M6 10 Core,Apple,2026.0,geekbench7_single_core,rf,3910.0,2534.692261904762,1375.3077380952382
+4,Apple | apple m5 max 18 core,Apple M5 Max 18 Core,Apple,2026.0,geekbench7_single_core,rf,3734.0,2535.4297278911567,1198.5702721088433
+2,Apple | apple m5 ultra 36 core,Apple M5 Ultra 36 Core,Apple,2026.0,geekbench7_single_core,rf,3723.0,2536.4230612244896,1186.5769387755104
+3,Apple | apple m5 ultra 30 core,Apple M5 Ultra 30 Core,Apple,2026.0,geekbench7_single_core,rf,3705.0,2536.4230612244896,1168.5769387755104
+6,Apple | apple m5 pro 15 core,Apple M5 Pro 15 Core,Apple,2026.0,geekbench7_single_core,rf,3673.0,2535.4297278911567,1137.5702721088433
+5,Apple | apple m5 pro 18 core,Apple M5 Pro 18 Core,Apple,2026.0,geekbench7_single_core,rf,3663.0,2535.4297278911567,1127.5702721088433
+45,Apple | apple m4 max 16 core,Apple M4 Max 16 Core,Apple,2025.0,geekbench7_single_core,rf,3499.0,2535.4297278911567,963.5702721088433
+37,Apple | apple m4 max 14 core,Apple M4 Max 14 Core,Apple,2025.0,geekbench7_single_core,rf,3493.0,2546.6642176870746,946.3357823129254
+55,Apple | apple m4 pro 12 core,Apple M4 Pro 12 Core,Apple,2024.0,geekbench7_single_core,rf,3324.0,2546.6642176870746,777.3357823129254

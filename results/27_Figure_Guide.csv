@@ -1,0 +1,25 @@
+file,question,interpretation
+01_year_coverage.png,When does our collected dataset cover the most CPUs?,Coverage is uneven. Small early-year cohorts cannot support confident industry-wide claims.
+02_scores_by_benchmark.png,Which outcome can we model reliably?,PassMark targets have much broader coverage than most Cinebench and Geekbench targets.
+03_vendor_coverage_heatmap.png,Are all manufacturers equally represented?,Cross-architecture tests are limited by very small Apple/Qualcomm cohorts and missing targets.
+04_missing_hardware_heatmap.png,Which features need special handling?,Missingness differs by vendor; imputations must be learned on training folds only.
+05_source_verification_gap.png,Can we claim every value is independently checked?,"No. Logs are useful provenance, but mostly link to listings rather than model-specific score evidence."
+06_single_core_evolution.png,How did upper-quartile scores change over recent generations?,"Scores describe the processors present in each year; models, prices and workload conditions are not held fixed."
+07_multi_core_evolution.png,How did upper-quartile scores change over recent generations?,"Scores describe the processors present in each year; models, prices and workload conditions are not held fixed."
+08_2019_2025_cohort_gain.png,What was the 2019–2025 relative change?,Multi-core gains can reflect increasing cores and shifts in sampled products; this is not a same-CPU speedup.
+09_early_to_current.png,How different are the early and modern CPU cohorts?,Long-run gains are visible but historical sampling changes; not a Moore’s Law estimate or fixed-workload experiment.
+10_cores_vs_multicore.png,How is performance associated with core count?,"Core count is a useful predictor, but architecture, clocks and sampling are important confounders."
+11_boost_vs_single.png,Does GHz alone predict performance?,No single specification determines performance across different architectures and workloads.
+12_scaling_proxy.png,Do more cores produce proportionately larger multi-core scores?,"The ratio is an index, NOT CPU core efficiency, speedup, power efficiency, or an apples-to-apples runtime ratio."
+13_feature_set_r2.png,Does feature engineering actually improve prediction?,The basic hardware features provide most gains; added attributes require missing-data-aware processing.
+14_cv_vs_future_r2.png,Do models predict new processor generations as well as ordinary unseen CPUs?,"Not necessarily; test populations and distributions differ, so scores should not be treated as paired identical conditions."
+15_future_normalized_mae.png,Does the model beat a trivial prediction on newer hardware?,"Normalization compares improvement within benchmark types, not their raw units."
+16_cross_architecture_transfer.png,Will Intel/AMD-trained rules generalize to Apple/Qualcomm?,Small vendor test samples and different platforms mean large uncertainty; poor transfer is informative.
+17_new_cpu_scatter_passmark.png,Which newer CPU scores are badly over- or under-predicted?,Points far from the 45-degree line are errors; these can expose regime shifts or incorrect source records.
+18_new_cpu_scatter_geekbench.png,Which newer CPU scores are badly over- or under-predicted?,Points far from the 45-degree line are errors; these can expose regime shifts or incorrect source records.
+19_forecast_backtest_comparison.png,Which simple forecasting strategy is less misleading on recent history?,Short one-year backtests favor persistence for several series; long-run extrapolation is therefore unsafe.
+20_bootstrap_intervals.png,How stable was the apparent improvement on the reused held-out set?,"CIs are conditional on Phase 4 tested CPUs, not evidence of unseen-generation performance or data quality."
+21_permutation_importance.png,What increases model error when a feature is shuffled?,"Permutation importance measures prediction reliance in one previous holdout, not physical causation."
+22_apple_m1_m7.png,How much did base Apple M-series single-core scores change?,M7 figure is a conditional illustrative extrapolation; the dataset has only six observed generations.
+23_apple_core_count_conflicts.png,Can we trust every specification in the merged dataset?,No. This systematic mismatch check identifies rows for manual verification before architecture conclusions.
+24_long_horizon_what_if.png,What can long-run forecasts tell us without future architecture data?,"They show sensitivity to assumptions, not plausible M-series or future processor specifications."

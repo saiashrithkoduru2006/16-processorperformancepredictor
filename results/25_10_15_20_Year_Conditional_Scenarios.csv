@@ -1,0 +1,16 @@
+baseline_chip,baseline_year,scenario_year,annual_assumed_growth_pct,scenario_gb7_single_score,warning
+Apple M6 base,2026,2026,2.0,4005.0,Pure arithmetic conditional scenario; not calibrated or technologically established
+Apple M6 base,2026,2031,2.0,4421.843616816,Pure arithmetic conditional scenario; not calibrated or technologically established
+Apple M6 base,2026,2036,2.0,4882.072652079003,Pure arithmetic conditional scenario; not calibrated or technologically established
+Apple M6 base,2026,2041,2.0,5390.20269498814,Pure arithmetic conditional scenario; not calibrated or technologically established
+Apple M6 base,2026,2046,2.0,5951.219320893311,Pure arithmetic conditional scenario; not calibrated or technologically established
+Apple M6 base,2026,2026,5.0,4005.0,Pure arithmetic conditional scenario; not calibrated or technologically established
+Apple M6 base,2026,2031,5.0,5111.507657812502,Pure arithmetic conditional scenario; not calibrated or technologically established
+Apple M6 base,2026,2036,5.0,6523.722980243655,Pure arithmetic conditional scenario; not calibrated or technologically established
+Apple M6 base,2026,2041,5.0,8326.107358542531,Pure arithmetic conditional scenario; not calibrated or technologically established
+Apple M6 base,2026,2046,5.0,10626.45730910341,Pure arithmetic conditional scenario; not calibrated or technologically established
+Apple M6 base,2026,2026,8.0,4005.0,Pure arithmetic conditional scenario; not calibrated or technologically established
+Apple M6 base,2026,2031,8.0,5884.658947584002,Pure arithmetic conditional scenario; not calibrated or technologically established
+Apple M6 base,2026,2036,8.0,8646.494614077517,Pure arithmetic conditional scenario; not calibrated or technologically established
+Apple M6 base,2026,2041,8.0,12704.537302364079,Pure arithmetic conditional scenario; not calibrated or technologically established
+Apple M6 base,2026,2046,8.0,18667.13336111648,Pure arithmetic conditional scenario; not calibrated or technologically established
