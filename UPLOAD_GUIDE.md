@@ -1,35 +1,27 @@
-# Upload the complete research project
+# Upload the full project to GitHub
 
-The project data, notebooks, plots, results and report are packaged in `CPU_Performance_Complete_GitHub_Files.zip`, supplied in the ChatGPT conversation.
+**Neural Nexus — Team 16**
 
-**Do not upload just the ZIP.** Extract it and copy the folders into this repository using GitHub Desktop:
+The complete set of files is in the downloadable `Neural_Nexus_Team_16_GitHub_Complete.zip` package shared in ChatGPT. Its top level already contains the correct GitHub folders and filenames.
 
-1. Clone `saiashrithkoduru2006/16-processorperformancepredictor` in GitHub Desktop.
-2. Extract the supplied ZIP and open the `CPU_Performance_GitHub_Ready` folder.
-3. Copy its contents (not the outer folder) into the cloned repository folder.
-4. Review the files, Commit to main, and Push origin.
+1. Download and extract the ZIP on your computer.
+2. Open GitHub Desktop and clone `saiashrithkoduru2006/16-processorperformancepredictor`.
+3. Open the clone folder through **Repository → Show in Explorer**.
+4. Copy the **contents** of the extracted `Neural_Nexus_Team_16_GitHub_Complete` folder into the clone folder. Do not copy the outer folder itself.
+5. Windows may ask you to merge folders and replace README/requirements files; choose Replace for the packaged versions.
+6. In GitHub Desktop, review the changes. Enter `Upload Neural Nexus Team 16 CPU research project` as the summary.
+7. Select **Commit to main**, then **Push origin**. Wait for synchronization.
+8. Refresh the GitHub repository website and confirm: `report/01_Research_Paper.pdf`, `notebooks/02_Model_Comparison_and_Experiments.ipynb`, `data/CPU_Benchmark_Observations.csv`, `results/`, and `figures/` appear.
+9. The full, real demonstration video must be recorded and published. Follow `video/01_Video_Demonstration_Script.pdf`. Put its actual public URL in the README after recording, not a placeholder URL.
 
-| Folder | Files |
-|---|---|
-| `code/` | Python experiments, visualizations, reproducibility scripts |
-| `notebooks/` | Executed Jupyter notebooks |
-| `data/` | Master catalog, enriched benchmarks, audit log, cleaned CSVs |
-| `results/` | Saved metrics, holdouts, backtests, uncertainty analyses |
-| `figures/` | All charts and plots |
-| `report/` | Final research paper (PDF/Word), proposal, references and charts appendix |
-| `presentation/` | PPTX, PDF, viva question bank |
-| `demo/` | Model files for Streamlit demo |
-| `audit/` | Source references and verification checks |
-| `video/` | Complete four-person spoken script, scene checklist and recording guide |
+**Do not upload the ZIP as a single GitHub file.** GitHub's file browser must show the actual individual project files.
 
-Run from repository root:
+Run locally with:
 
 ```bash
 python -m pip install -r requirements.txt
-python code/run_phase5.py
-python code/run_future_evolution.py
-python code/data_story.py
+python code/check_project_files.py
 streamlit run demo_streamlit.py
 ```
 
-The mandatory demonstration video is not prerecorded. The team must record the real working system and place an accessible URL in the README, not a fabricated link.
+Some results use compiled benchmark scores with incomplete source-level verification. That is documented in the paper, not hidden.

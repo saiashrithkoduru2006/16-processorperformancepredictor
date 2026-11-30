@@ -1,89 +1,86 @@
 # CPU Performance Prediction Across Generations and Architectures
 
-**Essentials of Data Science (CS5113) | Mahindra University | 2026**
+**Neural Nexus — Team 16**  
+Essentials of Data Science (CS5113) | Mahindra University | 2026
 
-We studied whether CPU benchmark scores can be estimated from published hardware specifications, and whether models that work on familiar processors also work on newer generations or different manufacturers.
+**Members:** SE24UMCS058, SE24UMCS003, SE24UMCS047, SE24UMCS098 (equal 25% contributions)
 
-**Team:** SE24UMCS058, SE24UMCS003, SE24UMCS047, SE24UMCS098 (25% contribution each)
+We studied whether processor benchmark scores can be estimated using hardware specifications and whether prediction reliability changes for newer generations and unseen manufacturers. Our study combines Intel, AMD, Apple and Qualcomm records with historical trend analysis, model comparisons, ablation tests, chronological evaluations and cross-manufacturer tests.
 
-## What this repository contains
+## Start with these files
 
-| Folder | Contents |
-| --- | --- |
-| [code/](code/) | Python scripts for dataset checks, experiments, graphs and reproducibility |
-| [notebooks/](notebooks/) | Executed Jupyter notebooks for data exploration, model development and forecasting |
-| [data/](data/) | Collected CPU specifications, enriched benchmark CSVs, cleaned modelling data and source log |
-| [results/](results/) | Saved evaluation metrics, split experiments, forecast backtests and result tables |
-| [figures/](figures/) | Benchmark coverage plots, feature relationships, model comparisons and evolution charts |
-| [report/](report/) | Final research paper (PDF and Word), collection journey, proposal and visual appendix |
-| [presentation/](presentation/) | Presentation slides, slide PDF and viva preparation |
-| [demo/](demo/) | Saved illustrative prediction models |
-| [audit/](audit/) | Source checks, processor identity corrections and review evidence |
-| [video/](video/) | Four-person video narration script and precise screen-recording instructions |
+| Order | File | What it explains |
+|---|---|---|
+| 1 | [Research Paper](report/01_Research_Paper.pdf) | Study, research basis, methodology, results and limitations |
+| 2 | [Dataset Exploration](notebooks/01_Data_Exploration_and_Visualizations.ipynb) | Descriptive analysis and useful graphics |
+| 3 | [Model Experiments](notebooks/02_Model_Comparison_and_Experiments.ipynb) | Baselines, features, ablation, evaluation |
+| 4 | [CPU Evolution and Forecasting](notebooks/03_Processor_Evolution_and_Forecasts.ipynb) | Historical growth, tests and projections |
+| 5 | [Presentation](presentation/01_Project_Presentation.pdf) | Visual walkthrough and main findings |
+| 6 | [Team Video Script](video/01_Video_Demonstration_Script.pdf) | Exact speaking parts and screen sequence |
 
-## Main finding
+## Folders
 
-High grouped-validation scores do not guarantee performance on later generations. For example, our grouped-validation Geekbench 7 single-core R² was approximately **0.957**, whereas its separate test on processors released in 2024–2026 yielded **R² ≈ −0.160**. These are different test populations, not paired measurements.
+- **data/** — master CPU catalog, enriched benchmark observations, clean modelling data, benchmark source log
+- **code/** — Python data analysis and experiment scripts
+- **notebooks/** — five executed Python notebooks
+- **results/** — metrics, held-out tests, model comparisons, error analyses and forecast CSVs
+- **figures/** — actual plots from the analyses
+- **report/** — final paper, visualization appendix, proposal and dataset-collection narrative
+- **presentation/** — slides and viva guide
+- **demo/** — model artifacts for the Streamlit predictor
+- **audit/** — source references, CPU matching decisions and specification comparisons
+- **references/** — project guidelines
+- **video/** — team recording script and instructions
 
-## Dataset in brief
+## Data and research findings
 
-- 4,717 CPU specifications in the broad master catalog
-- 1,340 benchmark-linked records in the analysis cohort
-- 4,380 valid positive scores across seven benchmark fields
-- Intel, AMD, Apple and Qualcomm appear in source data
-- Many benchmark scores are compiled from publicly accessible sources and are **not individually independently verified**.
+We examined 4,717 catalog entries and a 1,340-CPU scored cohort. After excluding 18 nonpositive Cinebench R23 placeholders, the dataset contains 4,380 positive observations over seven separate benchmark fields. These benchmark scales are not combined into a single target. Source data are compiled and partially verified, not presented as wholly independently scraped.
 
-This dataset is used for academic analysis only; original source links and limitations are listed in the report and the source log. No missing scores were fabricated.
+We compared a mean predictor, Ridge Regression and Random Forest. Our grouped-validation Geekbench 7 single-core score was approximately R²=0.957, but the separate evaluation on 2024–2026 CPUs returned R²=-0.160. The generalization difference, not just high accuracy, is the key result. Apple M7 and long-horizon projections are explicitly conditional scenarios, not official chip specifications.
 
-## Reproduce the results
+## How to run
 
-From the repository root, with Python 3.10+:
+Use Python 3.10 or newer and execute commands from the repository root:
 
 ```bash
 python -m pip install -r requirements.txt
-python code/run_phase5.py
-python code/run_future_evolution.py
-python code/data_story.py
+python code/evaluate_prediction_models.py
+python code/analyze_processor_evolution.py
+python code/create_data_visualizations.py
+python code/check_project_files.py
 jupyter lab
 ```
 
-Open the notebooks in `notebooks/`. The relevant CSV inputs are in `data/` and recorded results in `results/`.
+The five Jupyter notebooks are in `notebooks/` and can also be opened without retraining because their executed outputs are included.
 
-## Run the working demo
+### Live prediction demonstration
 
 ```bash
 streamlit run demo_streamlit.py
 ```
 
-Choose a manufacturer, cores, threads, release year and available clock/cache specifications, then press **Estimate benchmark scores**. The app illustrates the trained model; it is *not* a measured CPU benchmark or an independently evaluated performance claim.
+The demo estimates benchmark scores using trained in-sample illustrative models. It is not a measured CPU benchmark or an independent test result.
 
-## Research outcomes
+## Roles
 
-1. Data coverage and source quality for four processor vendors
-2. Links between core counts, clock speeds and benchmark measurements
-3. Mean baseline, Ridge regression and Random Forest comparisons
-4. Feature ablations, CPU-grouped validation and chronological holdouts
-5. Leave-one-manufacturer-out transfer tests and error analysis
-6. Observed historical trends and **conditional** future scenarios (not leaked/official results)
+| Student | Contribution | Share |
+|---|---|---|
+| SE24UMCS058 | Dataset sources, benchmarks, CPU identity cross-checks, evidence | 25% |
+| SE24UMCS003 | Merge, preprocessing, exploratory statistics, charts and methodology | 25% |
+| SE24UMCS047 | Research paper review, problem formulation, study design, report | 25% |
+| SE24UMCS098 | Regression models, feature ablations, cross-generation tests and analysis | 25% |
 
-## Team work (25% each)
+## Source references
 
-- **SE24UMCS058:** data collection, manufacturer and benchmark sources, model-name matching and cross-checks.
-- **SE24UMCS003:** merged tables, cleaning, descriptive statistics, EDA, visualizations and methodology.
-- **SE24UMCS047:** reference-paper study, research questions, problem framing, report and interpretations.
-- **SE24UMCS098:** regression model experiments, ablation, chronological and manufacturer tests, error plots.
-
-## Research paper and demonstration video
-
-The final paper is in `report/Final_CPU_Research_Paper_CS5113.pdf`. The full narration with exact screen sequence is in [video/VIDEO_DEMONSTRATION_SCRIPT.md](video/VIDEO_DEMONSTRATION_SCRIPT.md). A team-recorded video must be added to the repository or linked here after it is recorded and published. No public video URL has been claimed yet.
-
-## Main reference and original data sources
-
-- Wang et al. (2019), *Predicting New Workload or CPU Performance by Analyzing Public Datasets*: https://doi.org/10.1145/3284127
+- Wang et al. (2019), *Predicting New Workload or CPU Performance by Analyzing Public Datasets*, https://doi.org/10.1145/3284127
 - Historical specifications: https://www.kaggle.com/datasets/lincolnzh/cpu-specifications-dataset/data
-- Intel processor repository: https://github.com/toUpperCase78/intel-processors
-- AMD processor specifications: https://www.amd.com/en/products/specifications/processors.html
+- Intel: https://github.com/toUpperCase78/intel-processors
+- AMD: https://www.amd.com/en/products/specifications/processors.html
 - Geekbench: https://browser.geekbench.com/processor-benchmarks
 - PassMark: https://www.cpubenchmark.net/
 
-The complete data-source register and per-value enrichment log are in `audit/` and `data/`.
+See `data/Benchmark_Source_Log.csv` and `audit/06_Data_Source_Register.csv` for source references and checks.
+
+## Demonstration video
+
+The full four-person narration and screen-recording guide are in [video/](video/). The mandatory final team recording is not yet published. A video link will be included only when the actual recording exists; the script is not presented as a recording.
