@@ -3,7 +3,12 @@
 **Neural Nexus — Team 16**  
 Essentials of Data Science (CS5113) | Mahindra University | 2026
 
-**Members:** SE24UMCS058, SE24UMCS003, SE24UMCS047, SE24UMCS098 (equal 25% contributions)
+**Members:**
+SE24UMCS058 ASGS Raghuram
+SE24UMCS003 Koduru Ashrith
+SE24UMCS047 Kotakonda Sreemanya 
+SE24UMCS098 Tanya Ravulapalli
+(equal 25% contributions)
 
 We studied whether processor benchmark scores can be estimated using hardware specifications and whether prediction reliability changes for newer generations and unseen manufacturers. Our study combines Intel, AMD, Apple and Qualcomm records with historical trend analysis, model comparisons, ablation tests, chronological evaluations and cross-manufacturer tests.
 
