@@ -1,0 +1,14 @@
+[
+  {
+    "target": "passmark_multi_core",
+    "training_rows": 1334,
+    "model": "PassMark_Multi_Core_Demo_Model.joblib",
+    "warning": "This is a final in-sample demo model. Not a separate held-out evaluation. Most numeric targets are not independently web-verified."
+  },
+  {
+    "target": "geekbench7_single_core",
+    "training_rows": 435,
+    "model": "Geekbench7_Single_Core_Demo_Model.joblib",
+    "warning": "This is a final in-sample demo model. Not a separate held-out evaluation. Most numeric targets are not independently web-verified."
+  }
+]
