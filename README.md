@@ -27,6 +27,7 @@ We studied whether processor benchmark scores can be estimated using hardware sp
 | 3 | [Model Experiments](notebooks/02_Model_Comparison_and_Experiments.ipynb) | Baselines, features, ablation, evaluation |
 | 4 | [CPU Evolution and Forecasting](notebooks/03_Processor_Evolution_and_Forecasts.ipynb) | Historical growth, tests and projections |
 | 5 | [Presentation](presentation/01_Project_Presentation.pdf) | Visual walkthrough and main findings |
+| 6 | [Video Demonstration](Video) | https://youtu.be/951a0SL3OCU (Accessible Link) |
 
 
 ## Folders
