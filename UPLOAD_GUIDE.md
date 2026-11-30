@@ -1,27 +1,24 @@
-# Upload the full project to GitHub
+# Upload Neural Nexus Team 16's complete project
 
-**Neural Nexus — Team 16**
+**Repository:** https://github.com/saiashrithkoduru2006/16-processorperformancepredictor
 
-The complete set of files is in the downloadable `Neural_Nexus_Team_16_GitHub_Complete.zip` package shared in ChatGPT. Its top level already contains the correct GitHub folders and filenames.
+1. Download **Neural_Nexus_Team_16_GitHub_Complete.zip** from the ChatGPT response and choose **Extract All**.
+2. Open **GitHub Desktop** → **File** → **Clone repository** → **URL**; paste the repository address above.
+3. In GitHub Desktop choose **Repository** → **Show in Explorer**.
+4. Open the extracted `Neural_Nexus_Team_16_GitHub_Complete` folder. Select **everything inside** it: `README.md`, `code/`, `data/`, `notebooks/`, `figures/`, `results/`, `report/`, `presentation/`, `demo/`, `audit/`, `video/`, `references/` and the other top-level files.
+5. **Copy those contents into the cloned repository's root folder**, merging folders. Do **not** upload only the ZIP or place the whole extracted directory inside the repository.
+6. In GitHub Desktop enter commit summary `Upload Neural Nexus Team 16 complete CPU research project`, choose **Commit to main**, then **Push origin**.
+7. Refresh GitHub. Verify `report/01_Research_Paper.pdf`, `data/CPU_Benchmark_Observations.csv`, `notebooks/02_Model_Comparison_and_Experiments.ipynb`, `presentation/01_Project_Presentation.pptx`, and `video/01_Video_Demonstration_Script.pdf` appear.
+8. The **Actions** check validates the source files after the upload.
 
-1. Download and extract the ZIP on your computer.
-2. Open GitHub Desktop and clone `saiashrithkoduru2006/16-processorperformancepredictor`.
-3. Open the clone folder through **Repository → Show in Explorer**.
-4. Copy the **contents** of the extracted `Neural_Nexus_Team_16_GitHub_Complete` folder into the clone folder. Do not copy the outer folder itself.
-5. Windows may ask you to merge folders and replace README/requirements files; choose Replace for the packaged versions.
-6. In GitHub Desktop, review the changes. Enter `Upload Neural Nexus Team 16 CPU research project` as the summary.
-7. Select **Commit to main**, then **Push origin**. Wait for synchronization.
-8. Refresh the GitHub repository website and confirm: `report/01_Research_Paper.pdf`, `notebooks/02_Model_Comparison_and_Experiments.ipynb`, `data/CPU_Benchmark_Observations.csv`, `results/`, and `figures/` appear.
-9. The full, real demonstration video must be recorded and published. Follow `video/01_Video_Demonstration_Script.pdf`. Put its actual public URL in the README after recording, not a placeholder URL.
-
-**Do not upload the ZIP as a single GitHub file.** GitHub's file browser must show the actual individual project files.
-
-Run locally with:
-
+To test locally with Python 3.11+:
 ```bash
 python -m pip install -r requirements.txt
 python code/check_project_files.py
+python demo_cpu_predictor.py
 streamlit run demo_streamlit.py
 ```
 
-Some results use compiled benchmark scores with incomplete source-level verification. That is documented in the paper, not hidden.
+**Mandatory video:** `video/01_Video_Demonstration_Script.pdf` provides the complete four-person script, but the actual recording must be made and published by the team. Put its real public URL in the README and final submission once uploaded. Do not use a fictitious link.
+
+The source-audit files contain documented evidence and known limits. They do not pretend that every published benchmark value was independently checked.
