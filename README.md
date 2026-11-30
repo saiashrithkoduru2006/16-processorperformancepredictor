@@ -1,4 +1,4 @@
-# CPU Performance Prediction Across Generations and Architectures
+# Processor Performance Prediction Across Generations and Architectures
 
 
 **Neural Nexus — Team 16**  
