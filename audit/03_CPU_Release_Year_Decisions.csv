@@ -1,0 +1,158 @@
+benchmark_row,cpu_name,manufacturer,release_date_source_text,master_release_date_text,selected_year_for_analysis,year_decision,year_verification_level,source_disagreement_remains
+10,Intel Core Ultra 7 270K Plus,Intel,Q4 2025,2026-03-26,2026.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+27,AMD Ryzen 7 9850X3D,AMD,Q4 2025,2026-01-29,2026.0,manufacturer_or_published_source_confirmed,checked_against_public_source,False
+31,AMD Ryzen 9 9950X3D2,AMD,Q4 2025,2026-04-22,2026.0,manufacturer_or_published_source_confirmed,checked_against_public_source,False
+34,AMD Ryzen 7 9700F,AMD,Q1 2026,2025-09-16,2025.0,amd_source_file_year_used,independent_supplied_AMD_spec_file_not_live_page,False
+51,Intel Core Ultra 5 235A,Intel,Q2 2026,2025,2025.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+172,AMD Ryzen 3 PRO 5355G,AMD,Q4 2025,2024-09-05,2024.0,amd_source_file_year_used,independent_supplied_AMD_spec_file_not_live_page,False
+173,AMD Ryzen 3 PRO 5355GE,AMD,Q1 2025,2024-09-05,2024.0,amd_source_file_year_used,independent_supplied_AMD_spec_file_not_live_page,False
+174,AMD Ryzen 5 2600E,AMD,Q1 2025,2018,2018.0,amd_source_file_year_used,independent_supplied_AMD_spec_file_not_live_page,False
+184,AMD Ryzen 7 PRO 5755G,AMD,Q3 2025,2024-09-05,2024.0,amd_source_file_year_used,independent_supplied_AMD_spec_file_not_live_page,False
+185,AMD Ryzen 7 PRO 5755GE,AMD,Q1 2025,2024-09-05,2024.0,amd_source_file_year_used,independent_supplied_AMD_spec_file_not_live_page,False
+188,Intel 300T,Intel,Q1 2025,2024,2024.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+191,Intel Pentium G3460T @ 3.00GHz,Intel,Q1 2025,2015,2015.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+206,Intel Core i7-13700,Intel,2022-08-01,2023,2023.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+218,Intel Core i7-2600K @ 3.40GHz,Intel,2010-11-01,2011,2011.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+224,Intel Core2 Quad Q6600 @ 2.40GHz,Intel,2008-11-01,2007,2007.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+225,Intel Core2 Duo E6600 @ 2.40GHz,Intel,2008-11-01,2006,2006.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+231,Intel Core i5-13500,Intel,2022-08-01,2023,2023.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+238,Intel Core i5-13400,Intel,2022-08-01,2023,2023.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+249,Intel Core i7-11700K @ 3.60GHz,Intel,2020-12-01,2021,2021.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+266,AMD Ryzen 7 5700,AMD,2022-08-01,2024-01-31,2024.0,amd_source_file_year_used,independent_supplied_AMD_spec_file_not_live_page,False
+314,Intel Core i7-7700K @ 4.20GHz,Intel,2016-10-01,2017,2017.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+441,AMD Athlon 320GE,AMD,2021-09-01,2019-07-07,2019.0,amd_source_file_year_used,independent_supplied_AMD_spec_file_not_live_page,False
+698,AMD Ryzen 3 2300X,AMD,2019-01-01,2018-09-10,2018.0,amd_source_file_year_used,independent_supplied_AMD_spec_file_not_live_page,False
+720,AMD Ryzen 5 2500X,AMD,2019-02-01,2018-09-10,2018.0,amd_source_file_year_used,independent_supplied_AMD_spec_file_not_live_page,False
+742,AMD Ryzen 7 2700E,AMD,2019-09-01,2018,2018.0,manufacturer_or_published_source_confirmed,checked_against_public_source,False
+804,Intel Atom 230 @ 1.60GHz,Intel,2009-03-01,2008,2008.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+805,Intel Atom 330 @ 1.60GHz,Intel,2009-02-01,2008,2008.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+806,Intel Atom D2500 @ 1.86GHz,Intel,2012-04-01,2011,2011.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+811,Intel Atom D425 @ 1.80GHz,Intel,2011-01-01,2010,2010.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+814,Intel Atom E3815 @ 1.46GHz,Intel,2014-05-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+815,Intel Atom E3825 @ 1.33GHz,Intel,2014-06-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+816,Intel Atom E3845 @ 1.91GHz,Intel,2014-05-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+818,Intel Celeron 1019Y @ 1.00GHz,Intel,2014-05-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+819,Intel Celeron 1047UE @ 1.40GHz,Intel,2014-02-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+822,Intel Celeron 220 @ 1.20GHz,Intel,2009-03-01,2007,2007.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+823,Intel Celeron 420 @ 1.60GHz,Intel,2009-02-01,2007,2007.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+824,Intel Celeron 430 @ 1.80GHz,Intel,2009-02-01,2007,2007.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+825,Intel Celeron 440 @ 2.00GHz,Intel,2009-03-01,2006,2006.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+826,Intel Celeron 450 @ 2.20GHz,Intel,2009-03-01,2008,2008.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+828,Intel Celeron E1400 @ 2.00GHz,Intel,2009-02-01,2008,2008.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+829,Intel Celeron E1500 @ 2.20GHz,Intel,2009-05-01,2006,2006.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+834,Intel Celeron E3500 @ 2.70GHz,Intel,2011-03-01,2010,2010.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+836,Intel Celeron G1610 @ 2.60GHz,Intel,2012-12-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+839,Intel Celeron G1620T @ 2.40GHz,Intel,2014-03-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+846,Intel Celeron G1840T @ 2.50GHz,Intel,2015-04-01,2014,2014.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+848,Intel Celeron G3900 @ 2.80GHz,Intel,2016-02-01,2015,2015.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+849,Intel Celeron G3900T @ 2.60GHz,Intel,2016-04-01,2015,2015.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+850,Intel Celeron G3920 @ 2.90GHz,Intel,2016-06-01,2015,2015.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+852,Intel Celeron G3930T @ 2.70GHz,Intel,2018-11-01,2017,2017.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+853,Intel Celeron G3930TE @ 2.70GHz,Intel,2019-08-01,2017,2017.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+855,Intel Celeron G440 @ 1.60GHz,Intel,2012-02-01,2011,2011.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+856,Intel Celeron G460 @ 1.80GHz,Intel,2012-02-01,2011,2011.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+858,Intel Celeron G470 @ 2.00GHz,Intel,2014-03-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+863,Intel Celeron G4930T @ 3.00GHz,Intel,2020-07-01,2019,2019.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+864,Intel Celeron G4950 @ 3.30GHz,Intel,2021-03-01,2019,2019.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+870,Intel Celeron G550T @ 2.20GHz,Intel,2014-08-01,2012,2012.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+873,Intel Celeron G5900T @ 3.20GHz,Intel,2021-10-01,2020,2020.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+875,Intel Celeron G5905T @ 3.30GHz,Intel,2021-05-01,2020,2020.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+877,Intel Celeron G5925 @ 3.60GHz,Intel,2021-06-01,2020,2020.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+880,Intel Celeron J1750 @ 2.41GHz,Intel,2014-04-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+881,Intel Celeron J1800 @ 2.41GHz,Intel,2014-02-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+883,Intel Celeron J1900 @ 1.99GHz,Intel,2014-01-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+886,Intel Celeron J3355 @ 2.00GHz,Intel,2017-02-01,2016,2016.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+888,Intel Celeron J3455E @ 1.50GHz,Intel,2020-08-01,2019,2019.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+889,Intel Celeron J4005 @ 2.00GHz,Intel,2018-02-01,2017,2017.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+890,Intel Celeron J4025 @ 2.00GHz,Intel,2020-02-01,2019,2019.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+891,Intel Celeron J4105 @ 1.50GHz,Intel,2018-01-01,2017,2017.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+893,Intel Celeron J4125 @ 2.00GHz,Intel,2020-02-01,2019,2019.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+899,Intel Core i3-10100E @ 3.20GHz,Intel,2021-11-01,2020,2020.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+906,Intel Core i3-10325 @ 3.90GHz,Intel,2022-01-01,2021,2021.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+912,Intel Core i3-2102 @ 3.10GHz,Intel,2016-03-01,2011,2011.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+918,Intel Core i3-2330E @ 2.20GHz,Intel,2014-04-01,2011,2011.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+928,Intel Core i3-3250T @ 3.00GHz,Intel,2016-03-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+930,Intel Core i3-4020Y @ 1.50GHz,Intel,2014-01-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+940,Intel Core i3-4330T @ 3.00GHz,Intel,2014-02-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+941,Intel Core i3-4330TE @ 2.40GHz,Intel,2014-01-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+947,Intel Core i3-4370T @ 3.30GHz,Intel,2017-11-01,2015,2015.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+953,Intel Core i3-6098P @ 3.60GHz,Intel,2016-02-01,2015,2015.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+962,Intel Core i3-7101E @ 3.90GHz,Intel,2020-01-01,2017,2017.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+978,Intel Core i3-9350K @ 4.00GHz,Intel,2020-05-01,2019,2019.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+980,Intel Core i5 750S @ 2.40GHz,Intel,2012-07-01,2010,2010.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+994,Intel Core i5-2400 @ 3.10GHz,Intel,2010-12-01,2011,2011.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1000,Intel Core i5-2500 @ 3.30GHz,Intel,2010-12-01,2011,2011.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1001,Intel Core i5-2500K @ 3.30GHz,Intel,2010-12-01,2011,2011.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1026,Intel Core i5-4200H @ 2.80GHz,Intel,2014-01-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1028,Intel Core i5-4202Y @ 1.60GHz,Intel,2014-02-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1031,Intel Core i5-4302Y @ 1.60GHz,Intel,2014-01-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1032,Intel Core i5-4400E @ 2.70GHz,Intel,2014-03-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1046,Intel Core i5-4570TE @ 2.70GHz,Intel,2014-09-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1053,Intel Core i5-4670R @ 3.00GHz,Intel,2018-07-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1061,Intel Core i5-5675R @ 3.10GHz,Intel,2016-06-01,2015,2015.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1064,Intel Core i5-6402P @ 2.80GHz,Intel,2016-04-01,2015,2015.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1070,Intel Core i5-660 @ 3.33GHz,Intel,2009-12-01,2010,2010.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1078,Intel Core i5-7400T @ 2.40GHz,Intel,2016-11-01,2017,2017.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1080,Intel Core i5-7500 @ 3.40GHz,Intel,2016-12-01,2017,2017.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1100,Intel Core i7-2600 @ 3.40GHz,Intel,2010-12-01,2011,2011.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1116,Intel Core i7-4770R @ 3.20GHz,Intel,2014-01-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1119,Intel Core i7-4770TE @ 2.30GHz,Intel,2015-07-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1130,Intel Core i7-5775R @ 3.30GHz,Intel,2016-05-01,2015,2015.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1136,Intel Core i7-6700TE @ 2.40GHz,Intel,2016-06-01,2015,2015.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1141,Intel Core i7-7700 @ 3.60GHz,Intel,2016-12-01,2017,2017.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1149,Intel Core i7-860S @ 2.53GHz,Intel,2011-04-01,2010,2010.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1161,Intel Core i7-9700E @ 2.60GHz,Intel,2020-11-01,2019,2019.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1170,Intel Core i9-10900E @ 2.80GHz,Intel,2021-11-01,2020,2020.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1188,Intel Core2 Duo E4300 @ 1.80GHz,Intel,2009-10-01,2006,2006.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1189,Intel Core2 Duo E4400 @ 2.00GHz,Intel,2008-12-01,2007,2007.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1190,Intel Core2 Duo E4500 @ 2.20GHz,Intel,2008-12-01,2007,2007.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1191,Intel Core2 Duo E4600 @ 2.40GHz,Intel,2008-12-01,2007,2007.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1193,Intel Core2 Duo E6300 @ 1.86GHz,Intel,2008-11-01,2006,2006.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1194,Intel Core2 Duo E6320 @ 1.86GHz,Intel,2008-12-01,2007,2007.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1195,Intel Core2 Duo E6400 @ 2.13GHz,Intel,2009-03-01,2006,2006.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1196,Intel Core2 Duo E6420 @ 2.13GHz,Intel,2008-11-01,2007,2007.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1197,Intel Core2 Duo E6540 @ 2.33GHz,Intel,2009-05-01,2007,2007.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1198,Intel Core2 Duo E6550 @ 2.33GHz,Intel,2008-11-01,2007,2007.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1199,Intel Core2 Duo E6700 @ 2.66GHz,Intel,2010-01-01,2006,2006.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1200,Intel Core2 Duo E6750 @ 2.66GHz,Intel,2008-11-01,2007,2007.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1201,Intel Core2 Duo E6850 @ 3.00GHz,Intel,2008-11-01,2007,2007.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1214,Intel Core2 Extreme X6800 @ 2.93GHz,Intel,2008-12-01,2006,2006.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1218,Intel Core2 Quad Q6700 @ 2.66GHz,Intel,2008-11-01,2007,2007.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1220,Intel Core2 Quad Q8300 @ 2.50GHz,Intel,2009-02-01,2008,2008.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1228,Intel Pentium D 805 @ 2.66GHz,Intel,2008-12-01,2005,2005.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1229,Intel Pentium D 830 @ 3.00GHz,Intel,2008-12-01,2005,2005.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1230,Intel Pentium D 915 @ 2.80GHz,Intel,2008-12-01,2006,2006.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1231,Intel Pentium D 940 @ 3.20GHz,Intel,2008-12-01,2006,2006.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1232,Intel Pentium D 950 @ 3.40GHz,Intel,2008-11-01,2006,2006.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1233,Intel Pentium D 960 @ 3.60GHz,Intel,2009-04-01,2006,2006.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1234,Intel Pentium E2140 @ 1.60GHz,Intel,2008-11-01,2007,2007.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1235,Intel Pentium E2160 @ 1.80GHz,Intel,2008-12-01,2006,2006.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1236,Intel Pentium E2180 @ 2.00GHz,Intel,2008-11-01,2007,2007.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1237,Intel Pentium E2200 @ 2.20GHz,Intel,2009-01-01,2007,2007.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1239,Intel Pentium E2220 @ 2.40GHz,Intel,2009-01-01,2008,2008.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1240,Intel Pentium E5200 @ 2.50GHz,Intel,2009-05-01,2008,2008.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1241,Intel Pentium E5300 @ 2.60GHz,Intel,2009-04-01,2008,2008.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1245,Intel Pentium E5800 @ 3.20GHz,Intel,2012-01-01,2010,2010.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1247,Intel Pentium E6500 @ 2.93GHz,Intel,2009-11-01,2008,2008.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1257,Intel Pentium G2030T @ 2.60GHz,Intel,2014-01-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1258,Intel Pentium G2100T @ 2.60GHz,Intel,2016-05-01,2012,2012.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1260,Intel Pentium G2120T @ 2.70GHz,Intel,2020-03-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1262,Intel Pentium G2140 @ 3.30GHz,Intel,2014-01-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1264,Intel Pentium G3220T @ 2.60GHz,Intel,2014-03-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1268,Intel Pentium G3250T @ 2.80GHz,Intel,2015-01-01,2014,2014.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1272,Intel Pentium G3320TE @ 2.30GHz,Intel,2014-01-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1274,Intel Pentium G3420T @ 2.70GHz,Intel,2014-09-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1279,Intel Pentium G3450T @ 2.90GHz,Intel,2015-10-01,2014,2014.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1285,Intel Pentium G4500T @ 3.00GHz,Intel,2016-03-01,2015,2015.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1314,Intel Pentium Gold G5600T @ 3.30GHz,Intel,2022-02-01,2019,2019.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1317,Intel Pentium Gold G6400T @ 3.40GHz,Intel,2021-04-01,2020,2020.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1321,Intel Pentium Gold G6500T @ 3.50GHz,Intel,2021-03-01,2020,2020.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1323,Intel Pentium Gold G6600 @ 4.20GHz,Intel,2021-03-01,2020,2020.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1326,Intel Pentium J2850 @ 2.41GHz,Intel,2014-05-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1327,Intel Pentium J2900 @ 2.41GHz,Intel,2014-02-01,2013,2013.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1331,Intel Pentium Silver J5040 @ 2.00GHz,Intel,2020-01-01,2019,2019.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1332,Intel Xeon W-1250P @ 4.10GHz,Intel,2021-05-01,2020,2020.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1336,Intel Xeon W-2255 @ 3.70GHz,Intel,2020-03-01,2019,2019.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1337,Intel Xeon W-2275 @ 3.30GHz,Intel,2020-12-01,2019,2019.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1338,Intel Xeon W-3175X @ 3.10GHz,Intel,2019-03-01,2018,2018.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False
+1339,Intel Xeon W-3265M @ 2.70GHz,Intel,2021-10-01,2019,2019.0,intel_upstream_catalog_used,separate_upstream_intel_archive_not_live_page,False

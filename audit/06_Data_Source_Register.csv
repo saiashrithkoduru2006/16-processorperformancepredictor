@@ -1,0 +1,13 @@
+role,source,URL_or_path,use_in_project,verification_caveat
+Original research,Wang et al. 2019,https://doi.org/10.1145/3284127,Reviewed primary paper,Not a source for modern GB7 scores
+Historical specification catalogue,Kaggle CPU specifications,https://www.kaggle.com/datasets/lincolnzh/cpu-specifications-dataset/data,Identified in team WhatsApp export,Source of earlier downloaded table; license should be checked
+Intel specifications,Intel processor archive,https://github.com/toUpperCase78/intel-processors,Downloaded archive provided by team,Not manufacturer certified; crosscheck conflicted dates
+AMD specifications,AMD processor catalog,https://www.amd.com/en/products/specifications/processors.html,Manufacturer specification catalogue,Exact origin of provided AMD CSV not independently established
+Geekbench,Geekbench processor chart,https://browser.geekbench.com/processor-benchmarks,Benchmark source family and score log,Generic listing links not individual score verification
+Geekbench Apple,Geekbench Mac chart,https://browser.geekbench.com/mac-benchmarks/,8 public chart value comparisons 2026-11-30,Dynamic aggregated scores; row in master is chip-based
+PassMark,CPU Benchmark,https://www.cpubenchmark.net/,Benchmark source family,Score collection methods and versions differ; see log
+Cinebench,Cinebench 2024 scores overview,https://www.cgdirector.com/cinebench-2024-scores/,Example benchmark family,Use only as indicated by source log
+Cinebench,CPU-Monkey comparison,https://www.cpu-monkey.com/en/,Supplementary benchmark family,Independent score provenance varies
+Apple product launch,Apple M5 announcement Oct 2025,https://www.apple.com/newsroom/2025/10/apple-unleashes-m5-the-next-big-leap-in-ai-performance-for-apple-silicon/,Official release-year reference,Not direct proof of GB7 chip score
+Apple product launch,Apple M6 announcement Aug 2026,https://www.apple.com/newsroom/2026/08/apple-introduces-m6-and-m5-ultra-for-a-big-leap-in-performance-and-ai-compute/,Official M6 existence and 12 core CPU,M7 remains unannounced by Apple as of project date
+Course guidelines,Lecture 6 Project Guidelines,audit/Instructor_Project_Guidelines.pdf,Instructor rubric and template,Originally stated 2026-11-25 report deadline
